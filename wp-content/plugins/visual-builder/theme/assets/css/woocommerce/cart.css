@@ -1,0 +1,30 @@
+  #add_payment_method table.cart td.actions .coupon .input-text,
+  .woocommerce-cart table.cart td.actions .coupon .input-text,
+  .woocommerce-checkout table.cart td.actions .coupon .input-text {
+ 	outline: 0;
+ 	padding:var(--vb-global-fld-pd) !important;
+ 	min-height:var(--vb-global-fld-ht) !important;
+ 	height:auto !important;
+	align-items:center;
+	display:inline-flex;
+ 
+	color: var(--vb-global-fld-cr) !important;
+  	background-color: var(--vb-global-fld-bg) !important;
+	border-width: var(--vb-global-fld-br-wt) !important;
+	border-color: var(--vb-global-fld-br-cr) !important;
+	border-style: var(--vb-global-fld-br-st) !important;
+	box-shadow: var(--vb-global-fld-sd) !important;
+	border-radius: var(--vb-global-fld-rd) !important;
+  
+ 	font-size: var(--vb-global-fld-fn-sz)  !important;
+	line-height: var(--vb-global-fld-li-ht)  !important;
+	font-weight: var(--vb-global-fld-fn-wt)  !important;
+	text-decoration: var(--vb-global-fld-txt-dec) !important;
+	text-transform: var(--vb-global-fld-txt-tf)  !important;
+	letter-spacing: var(--vb-global-fld-lt-sp)  !important;
+	word-spacing: var(--vb-global-fld-wd-sp)  !important;
+	font-style: var(--vb-global-fld-fn-st)  !important;
+		
+	transition-duration: var(--vb-global-ti-duration) !important;
+	transition-property: var(--vb-global-ti-property) !important;
+}

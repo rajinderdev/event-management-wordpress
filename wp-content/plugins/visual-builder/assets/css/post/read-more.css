@@ -1,0 +1,32 @@
+.vb-btn-read-more[class*="vb-btn-"]{
+   	--btn-sp: var(--vb-read-sp,var(--vb-sp-m,10px)) 0px 0px 0px!important;
+
+	--btn-pd: var(--vb-read-pd,0em);
+	--btn-cr: var(--vb-read-cr,var(--vb-global-hl-cr));
+	--btn-hv-cr: var(--vb-read-hv-cr,var(--vb-global-lk-cr));
+	--btn-fn-fm: var(--vb-read-fn-fm,inherit);
+	--btn-fn-sz: var(--vb-read-fn-sz,var(--vb-read-sz,var(--vb-h4-fn-sz)));
+	--btn-fn-wt: var(--vb-read-fn-wt,500);
+	--btn-li-ht:var(--vb-read-li-ht,1.1em);
+	--btn-txt-dec: var(--vb-read-txt-dec,none);
+	--btn-txt-tf: var(--vb-read-txt-tf,none);
+	--btn-lt-sp: var(--vb-read-lt-sp,none);
+	--btn-wd-sp: var(--vb-read-wd-sp,none);
+	--btn-fn-st: var(--vb-read-fn-st,none);
+	--btn-bg: var(--vb-read-bg,transparent);
+	--btn-br-wt: var(--vb-read-br-wt,0px);
+	--btn-br-cr: var(--vb-read-br-cr,var(--vb-global-br-cr));
+	--btn-br-st: var(--vb-read-br-st,solid);
+	--btn-sd: var(--vb-read-sd,none);
+	--btn-rd: var(--vb-read-rd,var(--vb-global-btn-rd));
+	
+	--btn-hv-bg: var(--vb-read-hv-bg,var(--btn-bg));
+	--btn-hv-br-wt: var(--vb-read-hv-br-wt,var(--btn-br-wt));
+	--btn-hv-br-cr: var(--vb-read-hv-br-cr,var(--btn-br-cr));
+	--btn-hv-br-st: var(--vb-read-hv-br-st,var(--btn-br-st));
+	--btn-hv-sd: var(--vb-read-hv-sd,var(--btn-sd));
+	--btn-icn-cr: var(--vb-read-icn-cr,inherit);
+	--btn-icn-hv-cr: var(--vb-read-icn-cr,inherit);
+ 
+	--btn-ti: var(--vb-read-ti,var(--vb-global-ti-duration));
+}

@@ -1,0 +1,104 @@
+#add_payment_method table.cart td.actions .coupon .input-text,.woocommerce-cart table.cart td.actions .coupon .input-text,.woocommerce-checkout table.cart td.actions .coupon .input-text {
+	float: inline-start;
+	padding: 0px 15px;
+	margin: 0 4px 0 0px;
+	outline: 0;
+	line-height: 1;
+	width: auto !important;
+	font-size: 13px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation {
+	padding-inline-end: var(--vb-sp-x);
+	width: 25%;
+	border-inline-end: solid 1px var(--vb-global-br-cr);
+	float: inline-start;
+	margin-inline-start: 0px !important;
+}
+
+.woocommerce-account .woocommerce-MyAccount-content {
+	float: inline-end;
+	padding-inline-start: var(--vb-sp-l);
+	width: 75% !important;
+}
+
+.woocommerce-account .addresses .title .edit {
+	margin: 20px !important;
+	float: inline-start;
+}
+
+.woocommerce-MyAccount-navigation ul {
+ 	width:100%;
+	padding:0px !important;
+	margin:0px !important;
+  float: inline-start!important;
+ }
+
+.woocommerce-MyAccount-navigation-link {
+	margin: 0 !important;
+	width:100% !important;
+	  float: inline-start!important;
+
+	list-style: none;
+}
+
+.woocommerce-MyAccount-navigation-link a {
+	width: 100%;
+	float: inline-start;
+	padding: 10px 00px;
+}
+
+.woocommerce-MyAccount-navigation ul> li:last-child {
+	border-bottom: none !important;
+}
+
+.woocommerce-MyAccount-navigation-link.is-active a,.woocommerce-MyAccount-navigation-link:hover a {
+	color: var(--vb-global-lk-hv-cr) !important;
+	font-weight: 700 !important;
+}
+
+ 
+
+@media (max-width: 1024px) and (min-width: 768px) {
+	.woocommerce-account .woocommerce-MyAccount-navigation {
+		width: 33.33% !important;
+	}
+
+	.woocommerce-account .woocommerce-MyAccount-content {
+		width: 66.66% !important;
+	}
+}
+
+@media (max-width: 767px) {
+	.woocommerce-account .woocommerce-MyAccount-content,.woocommerce-account .woocommerce-MyAccount-navigation {
+		width: 100% !important;
+		padding: 0px !important;
+	}
+
+	.woocommerce-account .woocommerce-MyAccount-navigation {
+		border: none !important;
+	}
+
+	.woocommerce-account .woocommerce-MyAccount-content {
+		padding-top: var(--vb-sp-l) !important;
+		margin-top: var(--vb-sp-l)!important;
+		border-top: 1px solid  var(--vb-global-br-cr) !important;
+	}
+}
+
+.wishlist-title-container {
+	display: none !important;
+}
+
+.woocommerce-table__product-name .wc-item-meta,.woocommerce-table__product-name .wc-item-meta li {
+	margin-inline-start: 0px !important;
+	line-height: 1.5em;
+}
+
+.woocommerce-table__product-name .wc-item-meta p {
+	line-height: 1.5em!important;
+}
+
+.woocommerce ul.order_details li strong {
+	margin-top: 10px;
+}

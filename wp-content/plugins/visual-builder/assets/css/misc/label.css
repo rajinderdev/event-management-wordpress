@@ -1,0 +1,26 @@
+body .vb-txt-label {
+	--txt-pd: var(--vb-label-pd,0px);
+	--txt-wt: var(--vb-label-wt,fit-content);
+ 	--txt-cr: var(--vb-label-cr,var(--vb-global-lk-cr));
+	--txt-fn-fm: var(--vb-label-fn-fm,inherit);
+	--txt-fn-sz: var(--vb-label-fn-sz,var(--vb-fn-sz-xs));
+	--txt-fn-wt: var(--vb-label-fn-wt,500);
+	--txt-li-ht: var(--vb-label-li-ht,var(--vb-li-ht-sm));
+	--txt-txt-dec: var(--vb-label-txt-dec,none);
+	--txt-txt-tf: var(--vb-label-txt-tf,none);
+	--txt-lt-sp: var(--vb-label-lt-sp,none);
+	--txt-wd-sp: var(--vb-label-wd-sp,none);
+	--txt-fn-st: var(--vb-label-fn-st,none);
+	--txt-icn-cr: var(--vb-label-icn-cr,inherit);
+	--txt-icn-sz: var(--vb-label-icn-sz,1em);
+	--txt-icn-sp: var(--vb-label-icn-sp,7px);
+	--txt-icn-ht:auto;
+	--txt-box:'';
+	--txt-bg: var(--vb-label-bg,none);
+	--txt-br-wt: var(--vb-label-br-wt,0px);
+	--txt-br-cr: var(--vb-label-br-cr,var(--vb-global-br-cr));
+	--txt-br-st: var(--vb-label-br-st,solid);
+	--txt-sd: var(--vb-label-sd,initial);
+	--txt-rd: var(--vb-label-rd,var(--vb-global-btn-rd));
+	--txt-ti: var(--vb-label-ti,var(--vb-global-ti-duration));
+}

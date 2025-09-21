@@ -1,0 +1,375 @@
+@font-face {
+	font-family: 'visualbuilder';
+	font-weight: normal;
+	font-weight: 400;
+	src: url('../fonts/visualbuilder.woff2') format('woff2');
+}
+
+[class*="vb_icn_"]::before {
+	vertical-align: top !important;
+	font-style: normal !important;
+	font-family: 'visualbuilder';
+}
+
+.vb_icn_setting::before {
+	content: "\f001" !important;
+}
+
+.vb_icn_import_bold::before {
+	content: "\f003";
+}
+
+.vb_icn_export_bold::before {
+	content: "\f004";
+}
+
+.vb_icn_close_thin::before {
+	content: "\f005";
+}
+
+.vb_icn_duplicate::before {
+	content: "\f006";
+}
+
+.vb_icn_copy::before {
+	content: "\f007";
+}
+
+.vb_icn_folder::before {
+	content: "\f008";
+}
+
+.vb_icn_prev::before {
+	content: "\f010" !important;
+}
+
+.vb_icn_next::before {
+	content: "\f011";
+}
+
+.vb_icn_backend::before {
+	content: "\f012" !important;
+}
+
+.vb_icn_frontend::before {
+	content: "\f013" !important;
+}
+
+.vb_icn_template::before {
+	content: "\f014" !important;
+}
+
+.vb_icn_save::before {
+	content: "\f015" !important;
+}
+
+.vb_icn_fullscreen::before {
+	content: "\f016" !important;
+}
+
+.vb_icn_windowed::before {
+	content: "\f017" !important;
+}
+
+.vb_icn_desktop::before {
+	content: "\f018" !important;
+}
+
+.vb_icn_tablet::before {
+	content: "\f019" !important;
+}
+
+.vb_icn_mobile::before {
+	content: "\f020" !important;
+}
+
+.vb_icn_search::before {
+
+	content: "\f021" !important;
+}
+
+.vb_icn_close::before {
+	content: "\f022" !important;
+}
+
+.vb_icn_element_add::before,
+.vb_icn_add::before {
+	content: "\f023" !important;
+}
+
+.vb_icn_import::before {
+	content: "\f024" !important;
+}
+
+.vb_icn_paste::before {
+	content: "\f025" !important;
+}
+
+.vb_icn_template_add::before {
+	content: "\f026" !important;
+}
+
+.vb_icn_template_save::before {
+	content: "\f027" !important;
+}
+
+.vb_icn_export::before {
+	content: "\f028" !important;
+}
+.vb_icn_toggle::before,
+.vb_icn_top::before {
+	content: "\f029" !important;
+}
+
+.vb_icn_bottom::before {
+	content: "\f030" !important;
+}
+
+.vb_icn_loading::before {
+	content: "\f031";
+}
+ .vb_icn_text-start::before,
+.rtl .vb_icn_text-end::before
+ {
+	content: "\f032";
+}
+
+.vb_icn_text-center::before {
+	content: "\f033";
+}
+
+.vb_icn_text-end::before,
+.rtl .vb_icn_text-start::before{
+	content: "\f034";
+}
+
+.vb_icn_text-top::before {
+	content: "\f035";
+}
+
+.vb_icn_text-middle::before {
+	content: "\f036";
+}
+
+.vb_icn_text-bottom::before {
+	content: "\f037";
+}
+
+.vb_icn_text-justify::before {
+	content: "\f038";
+}
+
+.vb_icn_align-start::before,
+.rtl .vb_icn_align-end::before{
+	content: "\f039";
+}
+
+.vb_icn_align-center::before {
+	content: "\f040";
+}
+
+.vb_icn_align-end::before,
+.rtl .vb_icn_align-start::before {
+	content: "\f041";
+}
+
+.vb_icn_align-width::before {
+	content: "\f042";
+}
+
+.vb_icn_align-top::before {
+	content: "\f043";
+}
+
+.vb_icn_align-middle::before {
+	content: "\f044";
+}
+
+.vb_icn_align-bottom::before {
+	content: "\f045";
+}
+
+.vb_icn_align-height::before {
+	content: "\f046";
+}
+
+.vb_icn_none::before {
+	content: "\f047";
+}
+
+.vb_icn_contextmenu::before {
+	content: "\f048" !important;
+}
+
+.vb_icn_edit::before,
+.vb_icn_options::before {
+	content: "\f049" !important;
+}
+
+.vb_icn_trash::before,
+.vb_icn_remove::before {
+	content: "\f050" !important;
+}
+
+.vb_icn_parent::before {
+	content: "\f051" !important;
+}
+.rtl .vb_icn_right::before,
+.vb_icn_left::before {
+	content: "\f052" !important;
+}
+.rtl .vb_icn_left::before,
+.vb_icn_right::before {
+	content: "\f053" !important;
+}
+
+
+.vb_icn_back::before {
+	content: "\f054" !important;
+}
+
+.vb_icn_view::before {
+	content: "\f055" !important;
+}
+
+.vb_icn_reset::before {
+	content: "\f056" !important;
+}
+
+.rtl .vb_icn_arrow-right::before,
+.vb_icn_arrow-left::before {
+	content: "\f057" !important;
+}
+.rtl .vb_icn_arrow-left::before,
+.vb_icn_arrow-right::before {
+	content: "\f058" !important;
+}
+
+.vb_icn_arrow-top::before {
+	content: "\f059" !important;
+}
+
+.vb_icn_arrow-bottom::before {
+	content: "\f060" !important;
+}
+
+.vb_icn_horizontal-start::before {
+	content: "\f061" !important;
+}
+
+.vb_icn_horizontal-center::before {
+	content: "\f062" !important;
+}
+
+.vb_icn_horizontal-end::before {
+	content: "\f063" !important;
+}
+
+.vb_icn_horizontal-space-between::before {
+	content: "\f064" !important;
+}
+
+.vb_icn_horizontal-space-around::before {
+	content: "\f065" !important;
+}
+
+.vb_icn_horizontal-space-evenly::before {
+	content: "\f066" !important;
+}
+
+
+.vb_icn_vertical-start::before {
+	content: "\f067" !important;
+}
+
+.vb_icn_vertical-center::before {
+	content: "\f068" !important;
+}
+
+.vb_icn_vertical-end::before {
+	content: "\f069" !important;
+}
+
+.vb_icn_vertical-space-between::before {
+	content: "\f070" !important;
+}
+
+.vb_icn_vertical-space-around::before {
+	content: "\f071" !important;
+}
+
+.vb_icn_vertical-space-evenly::before {
+	content: "\f072" !important;
+}
+
+.vb_icn_position-start::before ,
+.rtl .vb_icn_position-end::before {
+	content: "\f073" !important;
+
+}
+
+.vb_icn_position-top::before {
+	content: "\f074" !important;
+
+}
+
+.vb_icn_position-end::before,
+.rtl .vb_icn_position-start::before {
+	content: "\f075" !important;
+
+}
+
+.vb_icn_align-item-top::before {
+	content: "\f076" !important;
+
+}
+
+.vb_icn_align-item-middle::before {
+	content: "\f077" !important;
+
+}
+
+.vb_icn_align-item-bottom::before {
+	content: "\f078" !important;
+
+}
+
+.vb_icn_align-item-start::before,
+.rtl .vb_icn_align-item-end::before {
+	content: "\f079" !important;
+
+}
+
+.vb_icn_align-item-center::before {
+	content: "\f080" !important;
+
+}
+
+.vb_icn_align-item-end::before,
+.rtl .vb_icn_align-item-start::before {
+	content: "\f081" !important;
+
+}
+
+.vb_icn_dockmenu::before {
+	content: "\f082" !important;
+
+}
+
+.vb_icn_side::before {
+	content: "\f083" !important;
+
+}
+
+.vb_icn_below::before {
+	content: "\f084" !important;
+
+}
+.vb_icn_column::before {
+	content: "\f085" !important;
+
+}
+.vb_icn_visualbuilder::before {
+	content: "\f086" !important;
+
+}

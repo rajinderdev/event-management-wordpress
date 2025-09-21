@@ -1,0 +1,262 @@
+label {
+	display: inline-block;
+	color: var(--vb-global-lk-cr);
+	vertical-align: middle;
+	line-height: 1.5;
+	  margin-bottom:5px;
+
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+	font-family: inherit;
+	font-size: var(--vb-global-fld-fn-sz);
+	line-height: var(--vb-global-fld-li-ht);
+	margin: 0;
+	vertical-align: middle;
+}
+
+input[type='email'],
+input[type='date'],
+input[type='search'],
+input[type='number'],
+input[type='text'],
+input[type='tel'],
+input[type='url'],
+input[type='password'],
+textarea,
+select,
+body:is(body) .select2-container--default .select2-search--dropdown .select2-search__field,
+ body:is(body) .woocommerce form .form-row .input-text,
+ body:is(body) .woocommerce form .form-row select,
+body .wc-block-components-price-slider__controls .wc-block-components-price-slider__amount {
+	padding:var(--vb-global-fld-pd);
+	max-width: 100%;
+	width: 100%;
+	color: var(--vb-global-fld-cr);
+  	background-color: var(--vb-global-fld-bg);
+	border-width: var(--vb-global-fld-br-wt);
+	border-color: var(--vb-global-fld-br-cr);
+	border-style: var(--vb-global-fld-br-st);
+	box-shadow: var(--vb-global-fld-sd);
+	border-radius: var(--vb-global-fld-rd);
+  
+	font-size: var(--vb-global-fld-fn-sz) ;
+	font-weight: var(--vb-global-fld-fn-wt) ;
+	text-decoration: var(--vb-global-fld-txt-dec) ;
+	text-transform: var(--vb-global-fld-txt-tf) ;
+	letter-spacing: var(--vb-global-fld-lt-sp) ;
+	word-spacing: var(--vb-global-fld-wd-sp) ;
+	font-style: var(--vb-global-fld-fn-st) ;
+   line-height: var(--vb-global-fld-li-ht);
+	transition-duration: var(--vb-global-ti-duration);
+	transition-property: var(--vb-global-ti-property);
+	
+}
+
+body .elementor-search-form button,
+body .elementor-search-form input[type="search"] {
+	padding: 0 15px;
+}
+
+textarea ,
+body .woocommerce form .form-row textarea.input-text{
+	overflow: auto;
+	padding: var(--vb-global-fld-pd);
+	min-height:  var(--vb-global-fld-textarea-ht);
+	padding-top:0.75em;
+	padding-bottom:0.75em;
+	resize: vertical;
+	border-radius: var(--vb-global-fld-textarea-rd);
+}
+
+input[type=text]:focus,
+input[type=date]:focus,
+input[type=email]:focus,
+input[type=number]:focus,
+input[type=password]:focus,
+input[type=search]:focus,
+input[type=tel]:focus,
+input[type=url]:focus,
+select:focus,
+textarea:focus {
+	border-color: var(--vb-global-hl-cr);
+	outline: none;
+}
+
+button,
+input {
+	overflow: visible;
+}
+
+button,
+select {
+	text-transform: none;
+}
+
+.btn,
+.button,
+button,
+[type=button],
+[type=reset],
+[type=submit] {
+	width: auto;
+	-webkit-appearance: button;
+}
+
+.btn,
+.button,
+button,
+[type=submit],
+[type=button],
+body .wp-block-search .wp-block-search__button ,
+body .wc-block-components-price-slider__actions button[type="submit"]:not(.wp-block-search__button).wc-block-components-filter-submit-button,
+body .wc-block-stock-filter__actions button[type="submit"]:not(.wp-block-search__button).wc-block-components-filter-submit-button,
+body .editor-styles-wrapper .wc-block-stock-filter .wc-block-stock-filter__button, .wc-block-stock-filter__actions .wc-block-stock-filter__button {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+	outline: none;
+	vertical-align: middle;
+	text-align: center;
+	text-decoration: none;
+	text-shadow: none;
+ 	cursor: pointer;
+	
+	height: auto;
+	min-height: var(--vb-global-btn-ht);
+	padding: var(--vb-global-btn-pd);
+	
+	color: var(--vb-global-primary-cr);
+	background-color: var(--vb-global-primary-bg-cr);
+	border: var(--vb-global-btn-br-cr); 
+  	border-width: var(--vb-global-btn-br-wt) ;
+	border-color: var(--vb-global-btn-br-cr) ;
+	border-style: var(--vb-global-btn-br-st) ;
+	box-shadow: var(--vb-global-btn-sd);
+	border-radius: var(--vb-global-btn-rd);
+		 
+ 	font-size: var(--vb-global-btn-fn-sz) ;
+ 	font-weight: var(--vb-global-btn-fn-wt) ;
+	line-height: var(--vb-global-btn-li-ht) ;
+	text-decoration:var(--vb-global-btn-txt-dec) ;
+	text-transform: var(--vb-global-btn-txt-tf);
+	letter-spacing:  var(--vb-global-btn-lt-sp) ;
+	word-spacing: var(--vb-global-btn-wd-sp) ;
+	font-style:  var(--vb-global-btn-fn-st) ;
+
+ 
+	
+	transition-duration: var(--vb-global-ti-duration);
+	transition-property: var(--vb-global-ti-property);
+
+	
+}
+
+button:focus:not(:focus-visible),
+[type=submit]:focus:not(:focus-visible),
+[type=button]:focus:not(:focus-visible) {
+	outline: none;
+}
+
+.btn:hover,
+.button:hover,
+button:hover,
+button:focus,
+[type=submit]:hover,
+[type=submit]:focus,
+[type=button]:hover,
+[type=button]:focus,
+.wp-block-search .wp-block-search__button:hover {
+	text-decoration: none;
+
+	color: var(--vb-global-primary-hv-cr);
+ 	background-color: var(--vb-global-primary-hv-bg-cr);
+   	border-width: var(--vb-global-btn-hv-br-wt) ;
+	border-color: var(--vb-global-btn-hv-br-cr) ;
+	border-style: var(--vb-global-btn-hv-br-st) ;
+	box-shadow: var(--vb-global-btn-hv-sd);
+ }
+
+button:not(:disabled),
+[type=submit]:not(:disabled),
+[type=button]:not(:disabled) {
+	cursor: pointer;
+}
+
+.hw-cart-buttons a.button,
+.comment-form [type="submit"] {
+	color: var(--vb-global-primary-cr);
+	background: var(--vb-global-primary-bg-cr);
+}
+
+.hw-cart-buttons a.button:hover,
+.comment-form [type="submit"]:hover {
+	color: var(--vb-global-primary-hv-cr);
+	background: var(--vb-global-primary-hv-bg);
+}
+
+legend {
+	box-sizing: border-box;
+	color: inherit;
+	display: table;
+	max-width: 100%;
+	padding: 0;
+	white-space: normal;
+}
+
+progress {
+	vertical-align: baseline;
+}
+
+textarea {
+	overflow: auto;
+	resize: vertical;
+}
+
+[type=checkbox],
+[type=radio] {
+	box-sizing: border-box;
+ /* 1 */
+	padding: 0;
+	margin-inline-end: 7px;
+}
+
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+	height: auto;
+}
+
+[type=search] {
+	-webkit-appearance: textfield;
+	outline-offset: -2px;
+}
+
+[type=search]::-webkit-search-decoration {
+	-webkit-appearance: none;
+}
+
+::-webkit-file-upload-button {
+	-webkit-appearance: button;
+	font: inherit;
+}
+
+select {
+	display: block;
+	cursor: pointer;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+ 	padding-inline-end:25px;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2212%22%20height%3D%2212%22%20viewBox%3D%220%200%2012%2012%22%3E%3Ctitle%3Edown-arrow%3C%2Ftitle%3E%3Cg%20fill%3D%22%23000000%22%3E%3Cpath%20d%3D%22M10.293%2C3.293%2C6%2C7.586%2C1.707%2C3.293A1%2C1%2C0%2C0%2C0%2C.293%2C4.707l5%2C5a1%2C1%2C0%2C0%2C0%2C1.414%2C0l5-5a1%2C1%2C0%2C1%2C0-1.414-1.414Z%22%20fill%3D%22%23788898%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+	background-repeat: no-repeat;
+ 	background-size: 10px;
+	background-position: right 10px center;
+}
+.rtl select{
+	background-position: left 10px center;
+}

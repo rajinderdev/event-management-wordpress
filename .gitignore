@@ -1,0 +1,44 @@
+# WordPress Core Files
+/.htaccess
+/license.txt
+/readme.html
+/wp-*.php
+/wp-admin/
+/wp-includes/
+/xmlrpc.php
+
+# WordPress Config
+wp-config.php
+wp-config-sample.php
+
+# Default Themes (keep only custom themes)
+/wp-content/themes/twenty*/
+/wp-content/themes/hello-biz/
+
+# Default Plugins (keep only custom plugins)
+/wp-content/plugins/akismet/
+/wp-content/plugins/hello.php
+
+# Uploads and Cache
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/cache/
+/wp-content/backup-db/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+
+# Composer
+/vendor/

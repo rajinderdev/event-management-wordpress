@@ -1,0 +1,115 @@
+a,abbr,acronym,address,applet,article,aside,audio,b,big,blockquote,body,canvas,caption,center,cite,code,dd,del,details,dfn,div,dl,dt,em,embed,excerpt,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,html,i,iframe,img,ins,kbd,label,legend,li,mark,menu,nav,object,ol,output,p,pre,q,ruby,s,samp,section,small,span,strike,strong,sub,sup,table,tbody,td,tfoot,th,thead,time,tr,tt,u,ul,var,video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	vertical-align: baseline;
+}
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing:border-box;
+  -moz-box-sizing:border-box;
+  box-sizing:border-box
+}
+article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section {
+	display: block;
+}
+
+
+body {
+	direction: ltr;
+	font-family: var(--vb-global-font-family), arial,roboto, sans-serif;
+	color: var(--vb-global-cr,#666);
+	font-size: var(--vb-p-fn-sz);
+	line-height: var(--vb-p-li-ht);
+	width: 100%;
+	inset-inline-start: 0px;
+	--vb-global-bg-cn: none;
+	--vb-global-bg-img: none;
+	--vb-global-bg-cr: #ffffff;
+	--vb-global-bg-rp: no-repeat;
+	--vb-global-bg-at: initial;
+	--vb-global-bg-pos: center center;
+	--vb-global-bg-sz: cover;
+	--vs-glo-rd:var(--vb-global-rd);
+	background-image: var(--vb-global-bg-img);
+	background-color: var(--vb-global-bg-cr);
+	background-repeat: var(--vb-global-bg-rp);
+	background-attachment: var(--vb-global-bg-at);
+	background-position: var(--vb-global-bg-pos);
+	background-size: var(--vb-global-bg-sz);
+	margin: 0px;
+	
+  font-style:normal; 
+	
+}
+body.rtl{
+ direction: rtl ;
+}
+html > body {
+	overflow-x: hidden;
+}
+
+html.no-js, html.no-js > body {
+	float: inline-start;
+	width: 100%;
+}
+
+body * {
+	border-color: inherit;
+	transition-duration: var(--vb-global-ti-duration);
+	transition-property:var(--vb-global-ti-property);
+}
+
+body * {
+	box-sizing: border-box;
+}
+
+.vb-body-boxed .vb-wrapper-middle {
+	margin: auto;
+}
+
+.vb-wrapper-container {
+	float: inline-start;
+	width: 100%;
+}
+
+.vb-body-warp {
+	overflow: hidden;
+	width: 100%;
+	position: relative;
+	float: inset-inline-start;
+}
+ 
+html {
+	margin-top: 0px !important;
+}
+
+body.admin-bar {
+	margin-top: 32px !important;
+}
+
+body.admin-bar:has(>#yith-woocompare) {
+	margin-top: 0px !important;
+}
+
+.description ul {
+	list-style: none;
+}
+
+@media (max-width: 782px) {
+	#wpadminbar {
+		position: absolute !important;
+		top: 0px !important;
+	}
+
+	html {
+		margin-top: 0px !important;
+	}
+
+	body.admin-bar {
+		margin-top: 46px !important;
+	}
+}

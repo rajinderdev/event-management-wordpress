@@ -1,0 +1,267 @@
+.vb-element-single_product_price {
+	--vb-el-mg-bl-st: 10px;
+	--vb-el-mg-bl-en: 10px;
+	--vb-el-mg-in-en: var(--vb-global-mg-in-en);
+	--vb-el-mg-in-st: var(--vb-global-mg-in-st);
+ 	 display:none;
+}
+.vb-element-single_product_price:has(> *:not(.vb-price-wrap),.vb-price) {
+	display:flex;
+	flex-wrap: wrap;	 
+}
+.vb-price-wrap {
+	display: flex!important;
+	float: inline-start!important;
+	width: 100% !important;
+	justify-content: var(--vb-price-ag,start)!important;
+	text-align: var(--vb-price-ag,start)!important;
+	flex-wrap: wrap!important;
+	column-gap:var(--vb-price-gap,10px);
+}
+ body .price >.vb-price{
+	 --price-cr:inherit!important;
+	 --price-ag:inherit!important;
+ }
+body *:not(.vb-des,.vb-txt-price,.vb-txt-subtotal-price,.vb-nav-cart > li > a > span) > .vb-price,
+body .vb-woocommerce .price:has( > *:not(.vb-price)){
+	--price-sp: 0px;
+	--price-gap: var(--vb-price-gap,10px);
+	--price-dir: var(--vb-price-dir,row);
+	--price-cr: var(--vb-price-cr,var(--vb-global-lk-cr));
+	--price-fn-sz: var(--vb-price-fn-sz,var(--vb-price-sz,var(--vb-p-fn-sz)));
+	--price-fn-wt: var(--vb-price-fn-wt,500);
+	--price-li-ht: var(--vb-price-li-ht,var(--vb-p-li-ht));
+	--price-fn-fm: var(--vb-price-fn-fm,inherit);
+ 	--price-txt-dec: var(--vb-price-txt-dec,none);
+	--price-txt-tf: var(--vb-price-txt-tf,none);
+	--price-lt-sp: var(--vb-price-lt-sp,none);
+	--price-wd-sp: var(--vb-price-wd-sp,none);
+	--price-fn-st: var(--vb-price-fn-st,none);
+
+	--price-cur-cr: var(--vb-price-cur-cr,var(--price-cr));
+	--price-cur-fn-sz: var(--vb-price-cur-fn-sz,var(--vb-price-cur-sz,var(--price-fn-sz)));
+	--price-cur-fn-wt: var(--vb-price-cur-fn-wt,var(--price-fn-wt));
+	--price-cur-li-ht: var(--vb-price-cur-li-ht,var(--price-li-ht));
+	
+	
+	--price-regular-cr: var(--vb-price-regular-cr,var(--vb-global-gry-cr));
+	--price-regular-fn-sz: var(--vb-price-regular-fn-sz,var(--vb-price-regular-sz,var(--price-fn-sz)));
+	--price-regular-fn-wt: var(--vb-price-regular-fn-wt,var(--price-fn-wt));
+	--price-regular-li-ht: var(--vb-price-regular-li-ht,var(--price-li-ht));
+	
+	--price-regular-fn-fm: var(--vb-price-regular-fn-fm,var(--price-fn-fm,inherit));
+ 	--price-regular-txt-dec: var(--vb-price-regular-txt-dec,none);
+	--price-regular-txt-tf: var(--vb-price-regular-txt-tf,none);
+	--price-regular-lt-sp: var(--vb-price-regular-lt-sp,none);
+	--price-regular-wd-sp: var(--vb-price-regular-wd-sp,none);
+	--price-regular-fn-st: var(--vb-price-regular-fn-st,none);
+
+	--price-regular-cur-cr: var(--vb-price-regular-cur-cr,var(--price-regular-cr));
+	--price-regular-cur-fn-sz: var(--vb-price-regular-cur-fn-sz,var(--vb-price-regular-cur-sz,var(--price-regular-fn-sz)));
+	--price-regular-cur-fn-wt: var(--vb-price-regular-cur-fn-wt,var(--price-regular-fn-wt));
+	--price-regular-cur-li-ht: var(--vb-price-regular-cur-li-ht,var(--price-regular-li-ht));
+	
+	
+	--price-sale-cr: var(--vb-price-sale-cr,var(--vb-global-lk-cr));
+	--price-sale-fn-sz: var(--vb-price-sale-fn-sz,var(--vb-price-sale-sz,var(--price-fn-sz)));
+	--price-sale-fn-wt: var(--vb-price-sale-fn-wt,var(--price-fn-wt));
+	--price-sale-li-ht: var(--vb-price-sale-li-ht,var(--price-li-ht));
+	
+	--price-sale-fn-fm: var(--vb-price-sale-fn-fm,var(--price-fn-fm,inherit));
+ 	--price-sale-txt-dec: var(--vb-price-sale-txt-dec,none);
+	--price-sale-txt-tf: var(--vb-price-sale-txt-tf,none);
+	--price-sale-lt-sp: var(--vb-price-sale-lt-sp,none);
+	--price-sale-wd-sp: var(--vb-price-sale-wd-sp,none);
+	--price-sale-fn-st: var(--vb-price-sale-fn-st,none);
+
+	--price-sale-cur-cr: var(--vb-price-sale-cur-cr,var(--price-sale-cr));
+	--price-sale-cur-fn-sz: var(--vb-price-sale-cur-fn-sz,var(--vb-price-sale-cur-sz,var(--price-sale-fn-sz)));
+	--price-sale-cur-fn-wt: var(--vb-price-sale-cur-fn-wt,var(--price-sale-fn-wt));
+	--price-sale-cur-li-ht: var(--vb-price-sale-cur-li-ht,var(--price-sale-li-ht));
+	
+	width:fit-content !important;
+	margin:var(--price-sp,0px) !important;
+	display:inline-flex !important;
+	
+	
+	font-size:var(--price-fn-sz,var(--vb-p-fn-sz))!important;
+	line-height:var(--price-li-ht,var(--vb-p-li-ht))!important;
+	font-weight:var(--price-fn-wt,500)!important;
+	column-gap:10px;
+	flex-wrap: wrap;
+  text-align: center;
+ 
+  align-items: center;
+  justify-content: center;
+} 
+ 
+.vb-price > *:not(.woocommerce-Price-amount),
+.vb-price > *:not(.woocommerce-Price-amount) > *:not(.woocommerce-Price-amount),
+ body .vb-woocommerce .price:has( > *:not(.vb-price)) > *:not(.woocommerce-Price-amount),
+ body .vb-woocommerce .price:has( > *:not(.vb-price)) *:not(.woocommerce-Price-amount) > *:not(.woocommerce-Price-amount){
+	font-size:inherit !important;
+	font-weight:inherit !important;
+	line-height:inherit !important;	
+}
+body .vb-price .woocommerce-Price-amount,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) .woocommerce-Price-amount{
+
+ 	text-decoration: none!important;
+ 	position:relative!important;
+	float:none !important;
+	margin: 0 0px!important;
+	display:inline-flex !important;
+	flex-wrap:wrap;
+	align-items:start;
+	color: var(--price-cr,var(--vb-global-lk-cr))!important;
+	font-size: var(--price-fn-sz,inherit)!important;		
+ 	font-family: var(--price-fn-fm,inherit) !important;
+	font-weight: var(--price-fn-wt,inherit) !important;
+	line-height: var(--price-li-ht,inherit) !important;
+	text-decoration: var(--price-dec,none) !important;
+	text-transform: var(--price-txt-tf,none) !important;
+	letter-spacing: var(--price-lt-sp,none) !important;
+	word-spacing: var(--price-wd-sp,none) !important;
+	font-style: var(--price-fn-st,none) !important;	
+	
+ }
+body .vb-price .woocommerce-Price-amount  .woocommerce-Price-currencySymbol,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) .woocommerce-Price-amount  .woocommerce-Price-currencySymbol{
+	font-size: var(--price-cur-fn-sz,inherit)!important;
+	color: var(--price-cur-cr,inherit)!important;
+	font-weight: var(--price-cur-fn-wt,inherit) !important;
+	line-height: var(--price-cur-li-ht,inherit) !important;
+} 
+ 
+ 
+ body .vb-price *:has( > ins,> del),
+body .vb-price:has( > ins,> del),
+ body .vb-woocommerce .price:has( > *:not(.vb-price)) *:has( > ins,> del),
+body .vb-woocommerce .price:has( > ins,> del){
+	display:inline-flex  !important;
+	column-gap:var(--price-gap,0px) !important;
+	flex-wrap: wrap!important;
+  text-align: center!important;
+  align-items: center!important;
+  flex-direction:var(--price-dir,row)!important;
+  justify-content: center!important;
+}
+
+ body #yith-woocompare .vb-price .screen-reader-text,
+ body #yith-woocompare .vb-woocommerce .price:has( > *:not(.vb-price)) .screen-reader-text{
+	 display:none !important;
+ }
+
+body .vb-price del .woocommerce-Price-amount,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) del .woocommerce-Price-amount {
+
+ 	text-decoration: none!important;
+ 	position:relative!important;
+	float:none !important;
+	margin: 0 0px!important;
+	display: inline-flex!important;
+	flex-wrap:wrap!important;
+	align-items:start!important;
+	font-family: var(--price-regular-fn-fm,inherit) !important;
+	font-size: var(--price-regular-fn-sz,inherit)!important;
+	color: var(--price-regular-cr,var(--vb-global-gry-cr))!important;
+	font-weight: var(--price-regular-fn-wt,inherit) !important;
+	line-height: var(--price-regular-li-ht,inherit) !important;
+	text-decoration: var(--price-regular-dec,none) !important;
+	text-transform: var(--price-regular-txt-tf,none) !important;
+	letter-spacing: var(--price-regular-lt-sp,none) !important;
+	word-spacing: var(--price-regular-wd-sp,none) !important;
+	font-style: var(--price-regular-fn-st,none) !important;	
+ }
+body .vb-price del .woocommerce-Price-amount::before,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) del .woocommerce-Price-amount::before{
+	border-bottom:1px solid var(--price-regular-cr,var(--vb-global-gry-cr))!important;
+	position: absolute!important;
+	content: ""!important;
+	width: 100%!important;
+	inset-inline-start:0px!important;
+	top: 50%!important;
+	content:""!important;
+}
+body .vb-price del .woocommerce-Price-amount  .woocommerce-Price-currencySymbol,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) del .woocommerce-Price-amount  .woocommerce-Price-currencySymbol{
+	font-size: var(--price-regular-cur-fn-sz,inherit)!important;
+	color: var(--price-regular-cur-cr,inherit)!important;
+	font-weight: var(--price-regular-cur-fn-wt,inherit) !important;
+	line-height: var(--price-regular-cur-li-ht,inherit) !important;
+} 
+  
+body .vb-price ins .woocommerce-Price-amount,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) ins .woocommerce-Price-amount {
+
+  	position:relative!important;
+	float:none !important;
+	margin: 0 0px!important;
+	display: inline-flex!important;
+	flex-wrap:wrap!important;
+	align-items:start!important;
+	font-family: var(--price-sale-fn-fm,inherit) !important;
+	font-size: var(--price-sale-fn-sz,inherit)!important;
+	color: var(--price-sale-cr,var(--vb-global-hl-cr))!important;
+	font-weight: var(--price-sale-fn-wt,inherit) !important;
+	line-height: var(--price-sale-li-ht,inherit) !important;
+	text-decoration: var(--price-sale-dec,none) !important;
+	text-transform: var(--price-sale-txt-tf,none) !important;
+	letter-spacing: var(--price-sale-lt-sp,none) !important;
+	word-spacing: var(--price-sale-wd-sp,none) !important;
+	font-style: var(--price-sale-fn-st,none) !important;		
+ }
+ 
+body .vb-price  bdi,
+body .vb-woocommerce .price:has( > *:not(.vb-price))  bdi{
+	display:flex !important;
+	align-items:end !important;
+}
+body .vb-price ins .woocommerce-Price-amount  .woocommerce-Price-currencySymbol,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) ins .woocommerce-Price-amount  .woocommerce-Price-currencySymbol{
+	font-size: var(--price-sale-cur-fn-sz,inherit)!important;
+	color: var(--price-sale-cur-cr,inherit)!important;
+	font-weight: var(--price-sale-cur-fn-wt,inherit) !important;
+	line-height: var(--price-sale-cur-li-ht,inherit) !important;
+}
+
+ 
+body .vb-price > *:not(.woocommerce-Price-amount),
+body .vb-price > *:not(.woocommerce-Price-amount) > *:not(.woocommerce-Price-amount),
+body .vb-price del,
+body .vb-price inc,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) > *:not(.woocommerce-Price-amount),
+body .vb-woocommerce .price:has( > *:not(.vb-price)) > *:not(.woocommerce-Price-amount) > *:not(.woocommerce-Price-amount),
+body .vb-woocommerce .price:has( > *:not(.vb-price)) del,
+body .vb-woocommerce .price:has( > *:not(.vb-price)) inc {
+	display: contents!important;
+	transition: inherit !important;
+	color: inherit !important;
+	display: inherit !important;
+	text-shadow: inherit !important;
+	text-align: inherit !important;
+	float: inherit !important;
+	font-family: inherit !important;
+	font-size: inherit !important;
+	font-weight: inherit !important;
+	line-height: inherit !important;
+	text-decoration: inherit !important;
+	text-transform: inherit !important;
+	letter-spacing: inherit !important;
+	word-spacing: inherit !important;
+	font-style: inherit !important;
+	text-align: inherit !important;
+	text-stroke: inherit !important;
+	width: auto !important;
+	background-image: inherit !important;
+	-webkit-background-clip: inherit !important;
+	-webkit-text-fill-color: inherit !important;
+	-webkit-text-stroke: inherit !important;
+	  margin: 0px !important;
+}
+
+ 
+ .vb-price-wrap .vb-price {
+	--price-fn-sz: var(--vb-price-fn-sz,calc(var(--vb-fn-sz-l) * 1.5)) !important;
+	--price-li-ht:var(--vb-price-li-ht,calc(var(--vb-h6-li-ht))) !important;
+ }

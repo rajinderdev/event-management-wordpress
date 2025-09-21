@@ -1,0 +1,16 @@
+<?php
+if( ! function_exists( 'vb_library_single_blog_empty' ) ) {
+add_action('vb_library_vb_single_blog', 'vb_library_single_blog_empty');
+function vb_library_single_blog_empty($single_blog) {
+	
+	
+ 	 $single_blog['empty']= array(
+		'img'			=>  VISUALBUILDER_DIR.'framework/assets/image/header_empty.png',
+		'name'			=> __("Empty",'visual-builder'),
+		'element'		=> '',
+		);
+ 	return $single_blog;
+}
+}
+
+ 

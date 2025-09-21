@@ -1,0 +1,62 @@
+.vb_control_value[data-name="flex_direction"][data-value="row"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name="flex_direction_tablet"][data-value="row"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name="flex_direction_mobile"][data-value="row"]~.vb_control_setting i::before,
+.vb_control_value[data-name="flex_direction"][data-value="row-reverse"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name="flex_direction_tablet"][data-value="row-reverse"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name="flex_direction_mobile"][data-value="row-reverse"]~.vb_control_setting i::before {
+  	transform: rotate(0deg);
+}
+
+.vb_control_value[data-name="flex_direction"][data-value="column"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name="flex_direction_tablet"][data-value="column"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name="flex_direction_mobile"][data-value="column"]~.vb_control_setting i::before,
+.vb_control_value[data-name="flex_direction"][data-value="column-reverse"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name="flex_direction_tablet"][data-value="column-reverse"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name="flex_direction_mobile"][data-value="column-reverse"]~.vb_control_setting i::before {
+  	transform: rotate(90deg);
+}
+
+
+.vb_control_value[data-name*="layout"][data-value="top"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name*="layout_tablet"][data-value="top"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name*="layout_mobile"][data-value="top"]~.vb_control_setting i::before {
+ 	transform: rotate(00deg);
+}
+
+.vb_control_value[data-name*="layout"][data-value="start"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name="layout_tablet"][data-value="start"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name*="layout_mobile"][data-value="start"]~.vb_control_setting i::before,
+.vb_control_value[data-name*="layout"][data-value="end"]~.vb_control_setting i::before,
+.vb_control .vb_control_value[data-name*="layout_tablet"][data-value="end"]~.vb_control_setting i::before,
+.vb_options .vb_control .vb_control_value[data-name*="layout_mobile"][data-value="end"]~.vb_control_setting i::before {
+  	transform: rotate(90deg);
+}
+
+
+
+
+[control-id*="columns_tablet"] .vb_control_value[data-name="columns"][data-value="main"] ~ .vb_control_setting 
+li:has(input:not([value="main"])),
+
+[control-id*="columns_tablet"] .vb_control_value[data-name="columns"][data-value="main_end"] ~ .vb_control_setting 
+li:has(input:not([value="main"],[value="main_end"],[value="end_main"],[value="main_fullend"],[value="fullend_main"])),
+
+[control-id*="columns_tablet"] .vb_control_value[data-name="columns"][data-value="start_main"] ~ .vb_control_setting 
+li:has(input:not([value="main"],[value="main_start"],[value="start_main"],[value="main_fullstart"],[value="fullstart_main"]))
+
+{
+	display:none !important;	
+} 
+
+[control-id*="columns_mobile"] .vb_control_value[data-name="columns"][data-value="main"] ~ .vb_control_setting 
+li:has(input:not([value="main"])),
+
+[control-id*="columns_mobile"] .vb_control_value[data-name="columns"][data-value="main_end"] ~ .vb_control_setting 
+li:has(input:not([value="main"],[value="main_fullend"],[value="fullend_main"])),
+
+[control-id*="columns_mobile"] .vb_control_value[data-name="columns"][data-value="start_main"] ~ .vb_control_setting 
+li:has(input:not([value="main"],[value="main_fullstart"],[value="fullstart_main"]))
+
+{
+	display:none !important;	
+}

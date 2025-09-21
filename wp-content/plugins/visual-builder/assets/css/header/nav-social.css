@@ -1,0 +1,18 @@
+body .vb-nav-social > li > .vb-drop {
+	--drop-pd: var(--vb-sub-box-pd,20px);
+}
+
+body .vb-side-social {
+	--side-pd: var(--vb-sub-box-pd,20px);
+}
+
+.vb-nav-social  .vb-social-wrap .vb-social {
+	justify-content: center;
+}
+
+.vb-nav-social .vb-social,
+.vb-side-social .vb-social {
+	--scl-sz: var(--vb-scl-sz,1em);
+	--scl-cr: var(--vb-scl-cr,var(--menu-lab-cr));
+	--scl-bg: var(--vb-scl-bg,rgba(138,148,158,0.15));
+}

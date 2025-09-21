@@ -1,0 +1,34 @@
+.elementor-control.vb-elementor-label-name-bold .elementor-control-title {
+    font-weight: bold;
+}
+
+.elementor-control-layout:has(input[value="top"]:checked) ~ .elementor-control-layout_align  .elementor-choices i,
+.elementor-control-layout:has(input[value="top"]:checked) ~ .elementor-control-layout_align_tablet  .elementor-choices i,
+.elementor-control-layout:has(input[value="top"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+.elementor-control-layout_tablet:has(input[value="top"]:checked) ~ .elementor-control-layout_align_tablet  .elementor-choices i,
+.elementor-control-layout_tablet:has(input[value="top"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+body .elementor-control.elementor-control-layout_mobile:has(input[value="top"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+
+.elementor-control-layout:has(input[value="end"]:checked) ~ .elementor-control-layout_align  .elementor-choices i,
+.elementor-control-layout:has(input[value="end"]:checked) ~ .elementor-control-layout_align_tablet  .elementor-choices i,
+.elementor-control-layout:has(input[value="end"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+.elementor-control-layout_tablet:has(input[value="end"]:checked) ~ .elementor-control-layout_align_tablet  .elementor-choices i,
+.elementor-control-layout_tablet:has(input[value="end"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+body .elementor-control.elementor-control-layout_mobile:has(input[value="end"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i
+{
+	  	transform: rotate(0deg);
+ 		
+}
+.elementor-control-layout:has(input[value="top"]:checked) ~ .elementor-control-layout_align  .elementor-choices i,
+.elementor-control-layout:has(input[value="top"]:checked) ~ .elementor-control-layout_align_tablet  .elementor-choices i,
+.elementor-control-layout:has(input[value="top"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+.elementor-control-layout_tablet:has(input[value="top"]:checked) ~ .elementor-control-layout_align_tablet  .elementor-choices i,
+.elementor-control-layout_tablet:has(input[value="top"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i,
+body .elementor-control.elementor-control-layout_mobile:has(input[value="top"]:checked) ~ .elementor-control-layout_align_mobile  .elementor-choices i{
+	  	transform: rotate(-90deg);
+ }
+	
+ 
+  .elementor-choices i{
+	transition:300ms;  
+  }

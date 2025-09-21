@@ -1,0 +1,11 @@
+.vb-el-breadcrumbs-wrapper {
+	--vb-el-bg-cr: var(--vb-global-gry-bg)!important;
+	--vb-el-pd-bl-st: 00px!important;
+	--vb-el-pd-bl-en: 00px!important;
+	--vb-el-br-st: solid!important;
+	--vb-el-br-cr: var(--vb-global-br-cr)!important;
+	--vb-el-br-bl-st-wt: 0px!important;
+	--vb-el-br-bl-en-wt: 0px!important;
+	--vb-el-br-in-st-wt: 0px!important;
+	--vb-el-br-in-en-wt: 0px!important;
+}

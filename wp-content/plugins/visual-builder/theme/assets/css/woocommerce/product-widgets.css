@@ -1,0 +1,69 @@
+ .woocommerce .woocommerce-widget-layered-nav-list .woocommerce-widget-layered-nav-list__item {
+padding: 0 0 10px;
+  list-style: none;
+}
+ 
+ .widget.widget_products .vb-item-wrapper,
+  .widget.widget_recent_reviews  .vb-item-wrapper{
+ 	--vb-img-mx-wt:90px;
+  }
+
+ .widget.widget_shopping_cart {
+	--vb-layout-ag: center;
+ 
+	--vb-viewcart-cr: var(--vb-global-primary-cr)!important;
+	--vb-viewcart-bg: var(--vb-global-primary-bg)!important;
+	--vb-viewcart-br-wt: var(--vb-checkout-br-wt,0px)!important;
+	  --vb-img-mx-wt: 75px;
+}
+
+.widget.widget_shopping_cart  .vb-cart-wrap .vb-item-wrapper {
+	--vb-bw-gap: 2!important;
+	--vb-bw-br-wt: 1px!important;
+}
+
+.widget.widget_shopping_cart .vb-cart-wrap .vb-post-product .vb-tl-title {
+	--tl-fn-sz: var(--vb-h3-fn-sz) !important;
+}
+
+.widget.widget_shopping_cart  .vb-cart-wrap .vb-quantity-price {
+	margin-top: var(--vb-sp-m)!important;
+}
+
+.widget.widget_shopping_cart  .vb-cart-wrap .vb-post-product .vb-price {
+	margin-top: 0px !important;
+	--price-fn-sz: var(--vb-fn-sz-x) !important;
+}
+
+.widget.widget_shopping_cart  .vb-cart-total {
+	--vb-price-sz: var(--vb-h3-fn-sz)!important;
+	--vb-price-cr: var(--vb-global-hl-cr)!important;
+	--vb-total-fn-sz: var(--vb-h3-fn-sz)!important;
+	--vb-total-ag: center!important;
+}
+ 
+
+.widget.widget_product_search .woocommerce-product-search {
+	display: flex !important;
+}
+
+.widget.widget_product_search .woocommerce-product-search .search-field {
+	width: 0px !important;
+	flex-grow: 1 !important;
+}
+ 
+.woocommerce .widget_price_filter .price_slider_wrapper .ui-widget-content {
+	background: var(--vb-global-gry-bg);
+}
+
+
+
+.woocommerce .widget_price_filter .ui-slider .ui-slider-handle,
+.woocommerce .widget_price_filter .ui-slider .ui-slider-range {
+	background: var(--vb-global-hl-cr);
+}
+.woocommerce .widget_price_filter .price_label{
+	color: var(--vb-global-lk-cr);
+	font-weight:var(--vb-price-fn-wt,500);
+
+}

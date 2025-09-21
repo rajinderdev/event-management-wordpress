@@ -1,0 +1,176 @@
+ .vb-element-single_product_add_to_wish,
+  .vb-element-single_product_add_to_compare{
+ 	 width:auto !important;
+	 		--vb-el-mg-bl-st: 10px;
+	--vb-el-mg-bl-en: 10px;
+	--vb-el-mg-in-en: var(--vb-global-mg-in-en);
+	--vb-el-mg-in-st: var(--vb-global-mg-in-st);
+ }
+ .vb-element-single_product_add_to_wish.vb_element_preview.ui-sortable-placeholder,
+  .vb-element-single_product_add_to_compare.vb_element_preview.ui-sortable-placeholder,{
+ 	 width:100px !important;
+ }
+body .vb-add-to-wish,
+body .vb-add-to-compare{
+	display:flex!important;
+  width: fit-content !important;
+}
+body .vb-add-to-wish *:is(button,a),
+body .vb-add-to-compare a.compare {
+	
+	display:flex !important;
+	align-items: center!important;
+  justify-content: flex-start !important;
+  	width:fit-content !important;
+ 	height:var(--vb-atw-ht,1.5em) !important;
+	padding:0px var(--vb-atw-pd,0em) !important;	
+ 	color:var(--vb-atw-cr,var(--vb-global-cr)) !important;
+	
+	font-family:var(--vb-atw-fn-fm,inherit) !important;
+	font-size: var(--vb-atw-fn-sz,var(--vb-fn-sz-s)) !important;
+	font-weight: var(--vb-atw-fn-wt,400) !important;
+	line-height: var(--vb-atw-btn-li-ht,1.1em)!important;
+ 	text-decoration: var(--vb-atw-txt-dec,none) !important;
+	text-transtext: var(--vb-atw-txt-tf,none) !important;
+	letter-spacing: var(--vb-atw-lt-sp,none) !important;
+	word-spacing: var(--vb-atw-wd-sp,none) !important;
+	font-style: var(--vb-atw-fn-st,none) !important;
+  	gap: var(--vb-atw-icn-sp,7px) !important;
+	margin:0px !important;
+	transition-duration: var(--vb-atw-ti,var(--vb-global-ti-duration)) !important;
+	transition-property: var(--vb-global-ti-property) !important;
+	border:none !important;
+	background:none !important;
+	box-shadow:none !important;
+	border-radius:0px !important;
+	min-height:0px !important;
+	
+} 
+ body .vb-add-to-wish *:is(button,a):hover,
+  body .vb-add-to-compare  a.compare:hover{
+ 	color:var(--vb-atw-hv-cr,var(--vb-global-lk-hv-cr)) !important;
+	border:none !important;
+	background:none !important;
+	box-shadow:none !important;
+	border-radius:0px !important;
+	 
+ }
+body .vb-add-to-wish > div{
+	display:contents !important;
+}
+
+body .vb-add-to-wish *:is(button,a)::before,
+body .vb-add-to-compare  a.compare::before{
+	content:'\F014' !important;
+	font-family:vbicon  !important;
+	color: var(--vb-atw-icn-cr,inherit)!important;
+	font-size: var(--vb-atw-icn-sz,1.25em)!important;
+	font-weight: 400!important;
+	display: flex!important;
+	align-items: center!important;
+	opacity:1 !important;
+	position:relative !important;
+	line-height: var(--vb-atw-icn-ht,1.25em) !important;
+	width: 1.25em !important;
+	height: var(--vb-atw-icn-ht,1.25em) !important;
+	justify-content: center!important;
+	margin:0px !important;
+}
+body .vb-add-to-wish *:is(button,a) svg,
+body .vb-add-to-compare  a.compare svg{
+	display:none !important;
+}
+
+
+body .vb-add-to-wish *:is(button,a):hover::before,
+body .vb-add-to-compare a:hover::before{
+	color: var(--vb-atw-icn-hv-cr,inherit)!important;
+}
+ body .vb-add-to-wish *:is(button,a):after,
+body .vb-add-to-compare  a.compare:after{
+	content: "" !important;
+	z-index: -1 !important;
+	position: absolute !important;
+	top: 0px !important;
+	inset-inline-start: 0px !important;
+	width: 100% !important;
+	height: 100% !important;
+	background: var(--vb-atw-bg,transparent)!important;
+	border-width: var(--vb-atw-br-wt,0px) !important;
+	border-color: var(--vb-atw-br-cr,var(--vb-global-br-cr)) !important;
+	border-style: var(--vb-atw-br-st,solid) !important;
+	box-shadow: var(--vb-atw-sd,none) !important;
+	opacity:1  !important;
+	border-radius: var(--vb-atw-rd,var(--vb-global-btn-rd)) !important;
+	transition-duration: var(--vb-atw-ti,var(--vb-global-ti-duration)) !important;
+	transition-property: var(--vb-global-ti-property) !important;
+	box-sizing: border-box !important;	
+}
+body .vb-add-to-wish *:is(button,a):hover::after,
+body .vb-add-to-compare  a.compare:hover::after{
+	background: var(--vb-atw-hv-bg,var(--vb-atw-bg,transparent))!important;
+	border-width: var(--vb-atw-hv-br-wt,var(--vb-atw-br-wt,0px)) !important;
+	border-color: var(--vb-atw-hv-br-cr,var(--vb-atw-br-cr,var(--vb-global-br-cr))) !important;
+	border-style: var(--vb-atw-hv-br-st,var(--vb-atw-br-st,solid)) !important;
+	box-shadow: var(--vb-atw-hv-sd,var(--vb-atw-sd,none)) !important;
+}
+body .vb-add-to-wish.vb-add-to-wish-icon *:is(button,a),
+body .vb-add-to-compare.vb-add-to-compare-icon  a.compare {
+	padding:0px !important;
+ 	width:var(--vb-atw-ht,1.5em) !important;
+	justify-content:center  !important;
+}
+ 
+body .vb-add-to-wish span,
+body .vb-add-to-compare span {
+	display: contents !important;
+	font-size: inherit !important;
+	font-weight: inherit !important;
+	line-height: inherit !important;
+	color: inherit !important;
+	font-family: inherit !important;
+	font-size: inherit !important;
+	font-weight: inherit !important;
+	line-height: inherit !important;
+	text-decoration: inherit !important;
+	text-transform: inherit !important;
+	letter-spacing: inherit !important;
+	word-spacing: inherit !important;
+	font-style: inherit !important;
+	box-shadow: inherit !important;
+	border: inherit !important;
+	background: inherit !important;
+}
+ 
+ 
+body .vb-add-to-wish-text *:is(button,a)::before,
+body .vb-add-to-compare-text  a.compare::before{
+	display:none !important;
+}
+body .vb-add-to-wish-icon *:is(button,a) span,
+body .vb-add-to-compare-icon  a.compare span{
+	display:none !important;
+}
+
+body .vb-add-to-wish *:is(button,a)::before{
+		content:'\F014' !important;
+}
+body .vb-add-to-wish  svg{
+  display: none !important;
+}
+ 
+body .vb-add-to-wish:has(.yith-wcwl-add-to-wishlist-button.yith-wcwl-add-to-wishlist-button--added) *:is(button,a)::before,
+body .vb-add-to-wish:has(.yith-wcwl-wishlistexistsbrowse) *:is(button,a)::before,
+body .vb-add-to-wish:has(.yith-wcwl-wishlistaddedbrowse) *:is(button,a)::before {
+	content:'\F032' !important;
+}  
+  body .vb-add-to-wish .yith-wcwl-icon-svg__wrapper,
+   body .vb-add-to-wish  .feedback{
+	  display:none !important;
+ }
+ 
+body .vb-add-to-compare  a.compare::before{
+		content:'\F031' !important;
+}
+ 
+ 

@@ -1,0 +1,480 @@
+body{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 36px;
+		--vb-h2-fn-sz: 30px;
+		--vb-h3-fn-sz: 26px;
+		--vb-h4-fn-sz: 22px;
+		--vb-h5-fn-sz: 18px;
+		--vb-h6-fn-sz: 14px;
+		--vb-p-fn-sz: 16px;
+		--vb-h1-li-ht: calc(1em + 12px);
+		--vb-h2-li-ht: calc(1em + 11px);
+		--vb-h3-li-ht: calc(1em + 10px);
+		--vb-h4-li-ht: calc(1em + 9px);
+		--vb-h5-li-ht: calc(1em + 8px);
+		--vb-h6-li-ht: calc(1em + 7px);
+		
+ 		--vb-p-li-ht: 1.7;	
+ 		--vb-sp-p-li-ht: -0.35em;	
+		
+		--vb-li-ht-sm: 1.6em;
+ 		--vb-sp-li-ht-sm: -0.3em;	
+ 
+		--vb-fn-sz-xxl: 32px;
+		--vb-fn-sz-xl: 27px;
+		--vb-fn-sz-l: 23px;
+		--vb-fn-sz-m: 19px;
+		--vb-fn-sz-s: 16px;
+		--vb-fn-sz-xs: 14px;
+		
+		--vb-sp-xxl: 39px;
+		--vb-sp-xl: 29px;
+		--vb-sp-l: 24px;				
+		--vb-sp-m: 20px;				
+ 		--vb-sp-s:15px;
+		--vb-sp-xs: 10px;	
+}
+	
+	
+.vb-aw {
+	container: vb_aw / inline-size;
+}
+@container vb_aw (width >= 901px) {
+
+	.vb-aw > *,
+	.vb-aw {
+		visibility: visible!important;
+		--vb-h1-fn-sz: 36px;
+		--vb-h2-fn-sz: 30px;
+		--vb-h3-fn-sz: 26px;
+		--vb-h4-fn-sz: 22px;
+		--vb-h5-fn-sz: 18px;
+		--vb-h6-fn-sz: 14px;
+		--vb-p-fn-sz: 16px;
+		--vb-h1-li-ht: calc(1em + 12px);
+		--vb-h2-li-ht: calc(1em + 11px);
+		--vb-h3-li-ht: calc(1em + 10px);
+		--vb-h4-li-ht: calc(1em + 9px);
+		--vb-h5-li-ht: calc(1em + 8px);
+		--vb-h6-li-ht: calc(1em + 7px);
+		
+ 		--vb-p-li-ht: 1.7;	
+ 		--vb-sp-p-li-ht: -0.35em;	
+		
+		--vb-li-ht-sm: 1.6em;
+ 		--vb-sp-li-ht-sm: -0.3em;	
+ 
+		--vb-fn-sz-xxl: 32px;
+		--vb-fn-sz-xl: 27px;
+		--vb-fn-sz-l: 23px;
+		--vb-fn-sz-m: 19px;
+		--vb-fn-sz-s: 16px;
+		--vb-fn-sz-xs: 14px;
+		
+		--vb-sp-xxl: 39px;
+		--vb-sp-xl: 29px;
+		--vb-sp-l: 24px;				
+		--vb-sp-m: 20px;				
+ 		--vb-sp-s:15px;
+		--vb-sp-xs: 10px;		
+ 
+	}
+}
+@container vb_aw (width <= 900px) {
+
+	.vb-aw > *,
+	.vb-aw {
+ 
+		visibility: visible!important;
+		--vb-h1-fn-sz: 33px;
+		--vb-h2-fn-sz: 28px;
+		--vb-h3-fn-sz: 24px;
+		--vb-h4-fn-sz: 20px;
+		--vb-h5-fn-sz: 16px;
+		--vb-h6-fn-sz: 13px;
+		--vb-p-fn-sz: 15px;
+		--vb-h1-li-ht: calc(1em + 11px);
+		--vb-h2-li-ht: calc(1em + 10px);
+		--vb-h3-li-ht: calc(1em + 9px);
+		--vb-h4-li-ht: calc(1em + 8px);
+		--vb-h5-li-ht: calc(1em + 7px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		--vb-p-li-ht: 1.65;
+		--vb-sp-p-li-ht: .325em;	
+	
+		
+		--vb-li-ht-sm: 1.55;
+		--vb-sp-li-ht-sm: 0.275em;	
+		
+ 
+		--vb-fn-sz-xxl: 31px;
+		--vb-fn-sz-xl: 26px;
+		--vb-fn-sz-l: 22px;
+		--vb-fn-sz-m: 18px;
+		--vb-fn-sz-s: 16px;
+		--vb-fn-sz-xs: 14px;
+
+		--vb-sp-xxl: 38px;
+		--vb-sp-xl: 28px;
+		--vb-sp-l: 23px;				
+		--vb-sp-m: 18px;				
+ 		--vb-sp-s:14px;
+		--vb-sp-xs: 10px;
+  		
+
+	}
+}
+@container vb_aw (width <= 700px) {
+
+	.vb-aw > *,
+	.vb-aw{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 29px;
+		--vb-h2-fn-sz: 25px;
+		--vb-h3-fn-sz: 22px;
+		--vb-h4-fn-sz: 18px;
+		--vb-h5-fn-sz: 15px;
+		--vb-h6-fn-sz: 12px;
+		--vb-p-fn-sz: 15px;
+		--vb-h1-li-ht: calc(1em + 9px);
+		--vb-h2-li-ht: calc(1em + 8px);
+		--vb-h3-li-ht: calc(1em + 7px);
+		--vb-h4-li-ht: calc(1em + 7px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		--vb-p-li-ht: 1.65em;
+		--vb-sp-li-ht-sm: 0.325em;	
+	
+	
+		--vb-li-ht-sm: 1.55;
+		--vb-sp-li-ht-sm: 0.275em;	
+		
+		--vb-fn-sz-xxl: 30px;
+		--vb-fn-sz-xl: 25px;
+		--vb-fn-sz-l: 21px;
+		--vb-fn-sz-m: 17px;
+		--vb-fn-sz-s: 15px;
+		--vb-fn-sz-xs: 13px;
+
+		--vb-sp-xxl: 38px;
+		--vb-sp-xl: 27px;
+		--vb-sp-l: 22px;
+		--vb-sp-m: 15px;
+  		--vb-sp-s:13px;
+ 		--vb-sp-xs: 10px;
+		 
+  	}
+}
+
+ 
+ @container vb_aw (width <= 500px) {
+
+	.vb-aw > *,
+	.vb-aw {
+		visibility: visible!important;
+		--vb-h1-fn-sz: 25px;
+		--vb-h2-fn-sz: 22px;
+		--vb-h3-fn-sz: 19px;
+		--vb-h4-fn-sz: 16px;
+		--vb-h5-fn-sz: 14px;
+		--vb-h6-fn-sz: 12px;
+		--vb-p-fn-sz: 14px;
+		--vb-h1-li-ht: calc(1em + 8px);
+		--vb-h2-li-ht: calc(1em + 8px);
+		--vb-h3-li-ht: calc(1em + 7px);
+		--vb-h4-li-ht: calc(1em + 7px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		
+		--vb-p-li-ht: 1.65;
+		--vb-sp-li-ht-sm: 0.325em;	
+	
+	
+		--vb-li-ht-sm: 1.55;
+		--vb-sp-li-ht-sm: 0.275em;	
+ 
+		--vb-fn-sz-xxl: 28px;
+		--vb-fn-sz-xl: 23px;
+		--vb-fn-sz-l: 20px;
+		--vb-fn-sz-m: 17px;
+		--vb-fn-sz-s: 15px;
+		--vb-fn-sz-xs: 13px;
+		 
+	
+		--vb-sp-xxl: 36px;
+		--vb-sp-xl: 26px;
+		--vb-sp-l: 21px;
+		--vb-sp-m: 15px;
+  		--vb-sp-s:12px;
+ 		--vb-sp-xs: 10px;
+	 
+		
+ 
+  		
+	}
+}
+@container vb_aw (width <= 400px) {
+
+	.vb-aw > *,
+	.vb-aw{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 24px;
+		--vb-h2-fn-sz: 21px;
+		--vb-h3-fn-sz: 18px;
+		--vb-h4-fn-sz: 15px;
+		--vb-h5-fn-sz: 13px;
+		--vb-h6-fn-sz: 12px;
+		--vb-p-fn-sz: 14px;
+		--vb-h1-li-ht: calc(1em + 8px);
+		--vb-h2-li-ht: calc(1em + 8px);
+		--vb-h3-li-ht: calc(1em + 7px);
+		--vb-h4-li-ht: calc(1em + 7px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		--vb-p-li-ht: 1.65;
+		--vb-sp-li-ht-sm: 0.325em;	
+	
+	
+		--vb-li-ht-sm: 1.5;
+		--vb-sp-li-ht-sm: 0.25em;	
+  
+		--vb-fn-sz-xxl: 25px;
+		--vb-fn-sz-xl: 21px;
+		--vb-fn-sz-l: 18px;
+		--vb-fn-sz-m: 16px;
+		--vb-fn-sz-s: 14px;
+		--vb-fn-sz-xs: 12px;
+		
+		--vb-sp-xxl: 33px;
+		--vb-sp-xl: 24px;
+		--vb-sp-l: 19px;
+		--vb-sp-m: 15px;
+  		--vb-sp-s:12px;
+ 		--vb-sp-xs: 10px;
+ 		
+	}
+}
+
+ @container vb_aw (width <= 300px) {
+
+	.vb-aw > *,
+	.vb-aw{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 21px;
+		--vb-h2-fn-sz: 19px;
+		--vb-h3-fn-sz: 17px;
+		--vb-h4-fn-sz: 14px;
+		--vb-h5-fn-sz: 13px;
+		--vb-h6-fn-sz: 12px;
+		--vb-p-fn-sz: 14px;
+		--vb-h1-li-ht: calc(1em + 8px);
+		--vb-h2-li-ht: calc(1em + 8px);
+		--vb-h3-li-ht: calc(1em + 7px);
+		--vb-h4-li-ht: calc(1em + 7px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		--vb-p-li-ht: 1.6;
+		--vb-sp-li-ht-sm: 0.3em;	
+	
+	
+		--vb-li-ht-sm: 1.5;
+		--vb-sp-li-ht-sm: 0.25em;	
+ 
+		--vb-fn-sz-xxl: 23px;
+		--vb-fn-sz-xl: 19px;
+		--vb-fn-sz-l: 16px;
+		--vb-fn-sz-m: 14px;
+		--vb-fn-sz-s: 13px;
+		--vb-fn-sz-xs: 12px;
+		
+		
+		--vb-sp-xxl: 30px;
+		--vb-sp-xl: 22px;
+		--vb-sp-l: 18px;
+		--vb-sp-m: 14px;
+  		--vb-sp-s:11px;
+ 		--vb-sp-xs: 9px;
+		 
+  	}
+}
+
+ 
+
+
+@container vb_aw (width <= 250px) {
+
+	.vb-aw > *,
+	.vb-aw{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 18px;
+		--vb-h2-fn-sz: 17px;
+		--vb-h3-fn-sz: 15px;
+		--vb-h4-fn-sz: 13px;
+		--vb-h5-fn-sz: 12px;
+		--vb-h6-fn-sz: 11px;
+		--vb-p-fn-sz: 14px;
+		--vb-h1-li-ht: calc(1em + 8px);
+		--vb-h2-li-ht: calc(1em + 8px);
+		--vb-h3-li-ht: calc(1em + 7px);
+		--vb-h4-li-ht: calc(1em + 7px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		--vb-p-li-ht: 1.6;
+		--vb-sp-li-ht-sm: 0.3em;	
+	
+	
+		--vb-li-ht-sm: 1.5;
+		--vb-sp-li-ht-sm: 0.25em;	
+ 
+		--vb-fn-sz-xxl: 21px;
+		--vb-fn-sz-xl: 17px;
+		--vb-fn-sz-l: 15px;
+		--vb-fn-sz-m: 13px;
+		--vb-fn-sz-s: 13px;
+		--vb-fn-sz-xs: 12px;
+		
+ 		--vb-sp-xxl: 27px;
+ 		--vb-sp-xl: 20px;
+ 		--vb-sp-l: 17px;
+ 		--vb-sp-m: 13px;
+ 		--vb-sp-s:10px;
+		--vb-sp-xs: 8px;
+  	}
+}
+
+ @container vb_aw (width <= 200px) {
+
+	.vb-aw > *,
+	.vb-aw{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 15px;
+		--vb-h2-fn-sz: 15px;
+		--vb-h3-fn-sz: 14px;
+		--vb-h4-fn-sz: 13px;
+		--vb-h5-fn-sz: 12px;
+		--vb-h6-fn-sz: 11px;
+		--vb-p-fn-sz: 14px;
+		--vb-h1-li-ht: calc(1em + 8px);
+		--vb-h2-li-ht: calc(1em + 8px);
+		--vb-h3-li-ht: calc(1em + 7px);
+		--vb-h4-li-ht: calc(1em + 7px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		--vb-p-li-ht: 1.6;
+		--vb-sp-li-ht-sm: 0.3em;	
+	
+	
+		--vb-li-ht-sm: 1.5;
+		--vb-sp-li-ht-sm: 0.25em;
+			
+		--vb-fn-sz-xxl: 18px;
+		--vb-fn-sz-xl: 16px;
+		--vb-fn-sz-l: 14px;
+		--vb-fn-sz-m: 12px;
+		--vb-fn-sz-s: 12px;
+		--vb-fn-sz-xs: 11px;
+		
+		--vb-sp-xxl: 24px;
+		--vb-sp-xl: 19px;
+ 		--vb-sp-l: 16px;
+ 		--vb-sp-m: 13px;
+  		--vb-sp-s:9px;
+		--vb-sp-xs: 6px;
+  		
+	}
+}
+@container vb_aw (width <= 150px) {
+
+	.vb-aw > *,
+	.vb-aw{ 
+		visibility: visible!important;
+		--vb-h1-fn-sz: 12px;
+		--vb-h1-fn-sz: 12px;
+		--vb-h2-fn-sz: 12px;
+		--vb-h3-fn-sz: 11px;
+		--vb-h4-fn-sz: 11px;
+		--vb-h5-fn-sz: 11px;
+		--vb-h6-fn-sz: 11px;
+		--vb-p-fn-sz: 13px;
+		--vb-h1-li-ht: calc(1em + 6px);
+		--vb-h2-li-ht: calc(1em + 6px);
+		--vb-h3-li-ht: calc(1em + 6px);
+		--vb-h4-li-ht: calc(1em + 6px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+
+
+		
+		--vb-p-li-ht: 1.55;
+		--vb-sp-p-li-ht: 0.275em;	
+		
+		--vb-li-ht-sm: 1.45;
+		--vb-sp-li-ht-sm: 0.275em;	
+
+	
+		--vb-fn-sz-xxl: 15px;
+		--vb-fn-sz-xl: 13px;
+		--vb-fn-sz-l: 12px;
+		--vb-fn-sz-m: 11px;
+		--vb-fn-sz-s: 11px;
+		--vb-fn-sz-xs: 11px;
+		
+		--vb-sp-xxl: 22px;
+		--vb-sp-xl: 18px;
+ 		--vb-sp-l: 14px;
+ 		--vb-sp-m: 12px;
+ 		--vb-sp-s:8px;
+ 		--vb-sp-xs: 5px;
+	}
+}
+
+@container vb_aw (width <= 100px) {
+	
+	.vb-aw > *,
+	.vb-aw{
+		visibility: visible!important;
+		--vb-h1-fn-sz: 11px;
+		--vb-h2-fn-sz: 11px;
+		--vb-h2-fn-sz: 11px;
+		--vb-h3-fn-sz: 11px;
+		--vb-h5-fn-sz: 11px;
+		--vb-h6-fn-sz: 11px;
+		--vb-p-fn-sz: 13px;
+		--vb-h1-li-ht: calc(1em + 6px);
+		--vb-h2-li-ht: calc(1em + 6px);
+		--vb-h3-li-ht: calc(1em + 6px);
+		--vb-h4-li-ht: calc(1em + 6px);
+		--vb-h5-li-ht: calc(1em + 6px);
+		--vb-h6-li-ht: calc(1em + 6px);
+		
+		--vb-p-li-ht: 1.55;
+		--vb-sp-p-li-ht: 0.275em;	
+		
+		--vb-li-ht-sm: 1.45;
+		--vb-sp-li-ht-sm: 0.275em;	
+		
+		--vb-fn-sz-xxl: 14px;
+		--vb-fn-sz-xl: 13px;
+		--vb-fn-sz-l: 12px;
+		--vb-fn-sz-m: 11px;
+		--vb-fn-sz-s: 11px;
+		--vb-fn-sz-xs: 11px;
+		
+ 
+ 		--vb-sp-xxl: 19px;
+ 		--vb-sp-xl: 17px;
+  		--vb-sp-l: 13px;
+  		--vb-sp-m: 10px;
+  		--vb-sp-s:8px;
+		--vb-sp-xs: 5px;
+  		
+	}
+}
+
+ 

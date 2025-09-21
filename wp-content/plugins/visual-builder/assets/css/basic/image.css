@@ -1,0 +1,49 @@
+.vb-image-wrap {
+	display: flex!important;
+	float: inline-start!important;
+	width: 100% !important;
+	justify-content: var(--vb-img-ag,center)!important;
+	text-align: var(--vb-img-ag,center)!important;
+	flex-wrap: wrap!important;
+}
+.vb-img-blog[class*="vb-img-"],
+.vb-img-product[class*="vb-img-"],
+.vb-img-image[class*="vb-img-"],
+.vb-img-category[class*="vb-img-"] 
+  {
+	--img-sp: 0px;
+	--img-wt: var(--vb-img-wt,fit-content);
+	--img-mx-wt: var(--vb-img-mx-wt,100%);
+	--img-ht: var(--vb-img-ht,auto);
+	--img-ratio: var(--vb-img-ratio,1);
+	--img-op: var(--vb-img-op,1);
+	--img-bg: var(--vb-img-bg,transparent);
+	--img-br-wt: var(--vb-img-br-wt,0px);
+	--img-br-cr: var(--vb-img-br-cr,var(--vb-global-br-cr));
+	--img-br-st: var(--vb-img-br-st,solid);
+	--img-sd: var(--vb-img-sd,initial);
+	--img-rd: var(--vb-img-rd,var(--vb-global-rd));
+	--img-hv-op: var(--vb-img-hv-op,var(--img-op));
+	--img-hv-bg: var(--vb-img-hv-bg,var(--img-bg));
+	--img-hv-br-wt: var(--vb-img-hv-br-wt,var(--img-br-wt));
+	--img-hv-br-cr: var(--vb-img-hv-br-cr,var(--img-br-cr));
+	--img-hv-br-st: var(--vb-img-hv-br-st,var(--img-br-st));
+	--img-hv-sd: var(--vb-img-hv-sd,var(--img-sd));
+	--img-ti: var(--vb-img-ti,var(--vb-global-ti-duration));
+	--img-ob-fit: var(--vb-img-ob-fit,cover);
+	--img-ob-pos: var(--vb-img-ob-pos,center center);
+	--cap-ag: var(--vb-cap-ag,center);
+	--cap-cr: var(--vb-cap-cr,var(--vb-global-gry-cr));
+	--cap-txt-sd: var(--vb-cap-txt-sd,none);
+	--cap-fn-fm: var(--vb-cap-fn-fm,inherit);
+	--cap-fn-sz: var(--vb-cap-fn-sz,var(--vb-p-fn-sz));
+	--cap-fn-wt: var(--vb-cap-fn-wt,var(--vb-p-fn-wt));
+	--cap-li-ht: var(--vb-cap-li-ht,var(--vb-p-li-ht));
+	--cap-txt-dec: var(--vb-cap-txt-dec,none);
+	--cap-txt-tf: var(--vb-cap-txt-tf,none);
+	--cap-lt-sp: var(--vb-cap-lt-sp,none);
+	--cap-wd-sp: var(--vb-cap-wd-sp,none);
+	--cap-fn-st: var(--vb-cap-fn-st,italic);
+	--zoomove-sz: var(--vb-zoomove-sz,2);
+	--zoomove-bg:var(--vb-zoomove-bg,var(--vb-global-box-bg));
+}

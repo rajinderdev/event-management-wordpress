@@ -1,0 +1,65 @@
+
+ 
+.vb-element-blog,
+.vb-element-blog_carousel,
+.vb-element-single_blog_related,
+.vb-element-single_blog_related_carousel{
+	--vb-img-ratio:0.75;
+	--vb-gap: 20px;
+	--vb-min-gap: 20px;
+	--vb-global-ag:start;
+
+} 
+
+body  .vb-post-blog{
+	 --dt-sp:var(--vb-img-sp,var(--vb-sp-m))!important;
+	 
+	--post-ag:var(--vb-layout-ag,var(--blog-layout-ag))!important;
+	--dt-ag: var(--vb-ag,var(--blog-ag,start))!important;
+  }
+
+body .vb-post-blog .vb-img-blog {
+	--img-wt: var(--vb-img-wt,var(--blog-img-wt)) !important;
+ 	--img-mx-wt: var(--vb-img-mx-wt,var(--blog-img-mx-wt)) !important;
+ 
+
+	
+	align-self: var(--post-ag,initial) !important;
+	display: var(--post-display,flex) !important;
+	--img-ratio: var(--vb-img-ratio,0.75); 
+ 
+}
+
+body .vb-post-blog .vb-tl-title,
+body .vb-blog-navigation  .vb-tl-title {
+	--tl-fn-sz: var(--vb-tl-fn-sz,var(--vb-tl-sz,var(--vb-post-tl-fn-sz,var(--vb-h3-fn-sz))));
+	--tl-fn-wt: var(--vb-tl-fn-wt,var(--vb-post-tl-fn-wt,700));
+	--tl-li-ht: var(--vb-tl-li-ht,var(--vb-post-tl-li-ht,var(--vb-h3-li-ht)));
+	--tl-cr: var(--vb-tl-cr,var(--vb-post-tl-cr,var(--vb-global-tl-cr)));
+	
+}
+
+ 
+body .vb-post-blog .vb-txt-excerpt {
+	--txt-sp: var(--vb-ex-sp,var(--vb-ex-sz,var(--vb-sp-xs))) 0px 0px 0px !important;
+}
+
+body .vb-post-blog .vb-meta-wrap {
+	--meta-sp: var(--vb-meta-sp,var(--vb-meta-sp,var(--vb-sp-xs,10px))) 0px 0px 0px!important;
+	--meta-fn-sz: var(--vb-meta-fn-sz,var(--vb-meta-sz,var(--vb-fn-sz-xs))) !important;
+
+ 
+}
+
+@media  (max-width: 1200px) {
+	@container vb_aw (width <= 250px) {
+		body  .vb-post-blog .vb-txt-excerpt{
+			 display:none !important;
+		}
+ 	}
+	@container vb_aw (width <= 120px) {
+		body  .vb-post-blog .vb-badge-wrap{
+			display:none !important;
+		}
+ 	}
+}  

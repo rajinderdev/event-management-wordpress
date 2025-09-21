@@ -1,0 +1,83 @@
+body .vb_options.vb_icon_picker {
+	z-index: 1000001;
+}
+
+.vb_icon_item {
+	cursor: pointer;
+	width: 80px;
+	float:inline-start;
+	margin: 10px;
+}
+
+.vb_icon_item i {
+	width: 80px;
+	float:inline-start;
+	height: 80px;
+	font-size: 80px;
+	border-radius: 5px;
+	overflow: hidden;
+	box-shadow: 0 0 0 1px #e2e5e8;
+	text-align: center;
+}
+
+.vb_icon_item i::before {
+	text-align: center;
+	line-height: 80px;
+	font-size: 40px;
+	float:inline-start;
+	width: 100%;
+	background: var(--vb-icon-bg, inherit);
+	color: var(--vb-icon-cr, inherit);
+}
+
+.vb_icon_item span {
+	font-size: 12px;
+	text-align: center;
+	width: 100%;
+	line-height: 1.3em;
+	float:inline-start;
+	overflow: hidden;
+	height: 2.6em;
+	font-style: normal;
+	margin-top: 5px;
+}
+
+.vs_icon_content .fa {
+	width: 100%;
+	padding: 10px;
+}
+
+.vb_icon_head {
+	width: 100%;
+	float: inline-start;
+	margin-top: 20px;
+	background: var(--vb-gray-color);
+	margin: 10px !important;
+	font-size: 20px !important;
+	line-height: 1.5em !important;
+	padding: 10px 20px !important;
+	border-radius: 5px;
+	color: var(--vb-link-color);
+	font-weight: 700 !important;
+}
+
+h2.vb_icon_head:first-child {
+	margin-top: 0px !important;
+}
+
+.vb_icon_selected i {
+	color: var(--vb-main-color);
+	box-shadow: 0 0 0 1px var(--vb-main-color);
+}
+
+.vb_icon_selected span {
+	color: var(--vb-main-color);
+}
+
+[vb-has-search="active"] .vb_icon_item {
+	display: none;
+}
+
+[vb-has-search="active"] .vb_icon_head {
+	display: none !important;
+}

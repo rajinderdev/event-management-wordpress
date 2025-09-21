@@ -1,0 +1,63 @@
+ 
+.vb-breadcrumbs {
+ 	display:flex !important;
+	float:inline-start !important;
+	width:100% !important;
+	list-style:none !important;
+	align-items:center !important;
+	justify-content:var(--vb-brmb-ag,start)!important;
+	padding:0px !important;
+ 	margin:0px !important;
+	column-gap:var(--vb-brmb-gap,10px) !important;
+	flex-wrap:wrap !important;
+ 
+}
+.vb-breadcrumbs li {
+	float: inline-start;
+	list-style:none !important;
+
+ 	margin:  0px!important;
+	transition-duration: var(--vb-brmb-ti,var(--vb-global-ti-duration)) !important;
+	transition-property: var(--vb-global-ti-property);
+ 	color: var(--vb-brmb-cr,var(--vb-global-cr)) !important;
+
+	text-shadow: var(--vb-brmb-txt-sd,none) !important;
+	font-family: var(--vb-brmb-fn-fm,inherit) !important;
+	font-size: var(--vb-brmb-fn-sz,var(--vb-p-fn-sz))  !important;
+	font-weight: var(--vb-brmb-fn-wt,400) !important;
+	line-height: var(--vb-brmb-li-ht,var(--vb-p-li-ht)) !important;
+	text-decoration: var(--vb-brmb-txt-dec,none) !important;
+	text-transform: var(--vb-brmb-txt-tf,none) !important;
+	letter-spacing: var(--vb-brmb-lt-sp,none) !important;
+	word-spacing: var(--vb-brmb-wd-sp,none) !important;
+	font-style: var(--vb-brmb-fn-st,none) !important;
+}
+ 
+.vb-breadcrumbs li a,
+.vb-breadcrumbs li strong {
+	transition: inherit !important;
+	color: inherit !important;
+	display: inherit !important;
+	text-shadow: inherit !important;
+	text-align: inherit !important;
+	float: inherit !important;
+	font-family: inherit !important;
+	font-size: inherit !important;
+	font-weight: inherit !important;
+	line-height: inherit !important;
+	text-decoration: inherit !important;
+	text-transform: inherit !important;
+	letter-spacing: inherit !important;
+	word-spacing: inherit !important;
+	font-style: inherit !important;
+	text-align: inherit !important;
+	text-stroke: inherit !important;
+	font-size:inherit !important;
+ 
+  }
+ .vb-breadcrumbs li:has(a){
+	color: var(--vb-brmb-lk-cr,var(--vb-global-lk-cr)) !important;
+ }
+.vb-breadcrumbs li:has(a):hover{
+	color: var(--vb-brmb-lk-hv-cr,var(--vb-global-lk-hv-cr)) !important;
+}

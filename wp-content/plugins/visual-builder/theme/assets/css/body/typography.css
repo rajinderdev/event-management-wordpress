@@ -1,0 +1,89 @@
+h1{ 
+ 	font-size: var(--vb-custom-h1-fn-sz,var(--vb-h1-fn-sz)) ;
+ 	font-weight: var(--vb-custom-h1-fn-wt,var(--vb-global-tl-fn-wt)) ;
+	line-height: var(--vb-custom-h1-li-ht,var(--vb-h1-li-ht)) ;
+	text-decoration:var(--vb-custom-h1-txt-dec,var(--vb-global-tl-txt-dec)) ;
+	text-transform: var(--vb-custom-h1-txt-tf,var(--vb-global-tl-txt-tf));
+	letter-spacing:  var(--vb-custom-h1-lt-sp,var(--vb-global-tl-lt-sp)) ;
+	word-spacing: var(--vb-custom-h1-wd-sp,var(--vb-global-tl-wd-sp)) ;
+	font-style:  var(--vb-custom-h1-fn-st,var(--vb-global-tl-fn-st)) ;
+	
+}
+h2{ 
+ 	font-size: var(--vb-custom-h2-fn-sz,var(--vb-h2-fn-sz)) ;
+ 	font-weight: var(--vb-custom-h2-fn-wt,var(--vb-global-tl-fn-wt)) ;
+	line-height: var(--vb-custom-h2-li-ht,var(--vb-h2-li-ht)) ;
+	text-decoration:var(--vb-custom-h2-txt-dec,var(--vb-global-tl-txt-dec)) ;
+	text-transform: var(--vb-custom-h2-txt-tf,var(--vb-global-tl-txt-tf));
+	letter-spacing:  var(--vb-custom-h2-lt-sp,var(--vb-global-tl-lt-sp)) ;
+	word-spacing: var(--vb-custom-h2-wd-sp,var(--vb-global-tl-wd-sp)) ;
+	font-style:  var(--vb-custom-h2-fn-st,var(--vb-global-tl-fn-st)) ;
+ 	
+}
+h3{ 
+ 	font-size: var(--vb-custom-h3-fn-sz,var(--vb-h3-fn-sz)) ;
+ 	font-weight: var(--vb-custom-h3-fn-wt,var(--vb-global-tl-fn-wt)) ;
+	line-height: var(--vb-custom-h3-li-ht,var(--vb-h3-li-ht)) ;
+	text-decoration:var(--vb-custom-h3-txt-dec,var(--vb-global-tl-txt-dec)) ;
+	text-transform: var(--vb-custom-h3-txt-tf,var(--vb-global-tl-txt-tf));
+	letter-spacing:  var(--vb-custom-h3-lt-sp,var(--vb-global-tl-lt-sp)) ;
+	word-spacing: var(--vb-custom-h3-wd-sp,var(--vb-global-tl-wd-sp)) ;
+	font-style:  var(--vb-custom-h3-fn-st,var(--vb-global-tl-fn-st)) ;
+	
+}
+h4{ 
+ 	font-size: var(--vb-custom-h4-fn-sz,var(--vb-h4-fn-sz)) ;
+ 	font-weight: var(--vb-custom-h4-fn-wt,var(--vb-global-tl-fn-wt)) ;
+	line-height: var(--vb-custom-h4-li-ht,var(--vb-h4-li-ht)) ;
+	text-decoration:var(--vb-custom-h4-txt-dec,var(--vb-global-tl-txt-dec)) ;
+	text-transform: var(--vb-custom-h4-txt-tf,var(--vb-global-tl-txt-tf));
+	letter-spacing:  var(--vb-custom-h4-lt-sp,var(--vb-global-tl-lt-sp)) ;
+	word-spacing: var(--vb-custom-h4-wd-sp,var(--vb-global-tl-wd-sp)) ;
+	font-style:  var(--vb-custom-h4-fn-st,var(--vb-global-tl-fn-st)) ;
+	
+}
+
+h5{ 
+ 	font-size: var(--vb-custom-h5-fn-sz,var(--vb-h5-fn-sz)) ;
+ 	font-weight: var(--vb-custom-h5-fn-wt,var(--vb-global-tl-fn-wt)) ;
+	line-height: var(--vb-custom-h5-li-ht,var(--vb-h5-li-ht)) ;
+	text-decoration:var(--vb-custom-h5-txt-dec,var(--vb-global-tl-txt-dec)) ;
+	text-transform: var(--vb-custom-h5-txt-tf,var(--vb-global-tl-txt-tf));
+	letter-spacing:  var(--vb-custom-h5-lt-sp,var(--vb-global-tl-lt-sp)) ;
+	word-spacing: var(--vb-custom-h5-wd-sp,var(--vb-global-tl-wd-sp)) ;
+	font-style:  var(--vb-custom-h5-fn-st,var(--vb-global-tl-fn-st)) ;
+	
+}
+h6{ 
+ 	font-size: var(--vb-custom-h6-fn-sz,var(--vb-h6-fn-sz)) ;
+ 	font-weight: var(--vb-custom-h6-fn-wt,var(--vb-global-tl-fn-wt)) ;
+	line-height: var(--vb-custom-h6-li-ht,var(--vb-h6-li-ht)) ;
+	text-decoration:var(--vb-custom-h6-txt-dec,var(--vb-global-tl-txt-dec)) ;
+	text-transform: var(--vb-custom-h6-txt-tf,var(--vb-global-tl-txt-tf));
+	letter-spacing:  var(--vb-custom-h6-lt-sp,var(--vb-global-tl-lt-sp)) ;
+	word-spacing: var(--vb-custom-h6-wd-sp,var(--vb-global-tl-wd-sp)) ;
+	font-style:  var(--vb-custom-h6-fn-st,var(--vb-global-tl-fn-st)) ;
+ 	
+}
+body{ 
+ 	font-size: var(--vb-global-fn-sz) ;
+ 	font-weight: var(--vb-global-fn-wt) ;
+	line-height: var(--vb-global-li-ht) ;
+	text-decoration:var(--vb-global-txt-dec) ;
+	text-transform: var(--vb-global-txt-tf);
+	letter-spacing:  var(--vb-global-lt-sp) ;
+	word-spacing: var(--vb-global-wd-sp) ;
+	font-style:  var(--vb-global-fn-st) ;
+	
+}
+btn{ 
+ 	font-size: var(--vb-custom-btn-fn-sz,var(--vb-btn-fn-sz)) ;
+ 	font-weight: var(--vb-custom-btn-fn-wt,var(--vb-btn-fn-wt)) ;
+	line-height: var(--vb-custom-btn-fn-wt,var(--vb-btn-li-wt)) ;
+	text-decoration:var(--vb-custom-btn-txt-dec,none) ;
+	text-transform: var(--vb-custom-btn-txt-tf,none);
+	letter-spacing:  var(--vb-custom-btn-lt-sbtn,none) ;
+	word-spacing: var(--vb-custom-btn-wd-sbtn,none) ;
+	font-style:  var(--vb-custom-btn-fn-st,normal) ;
+ 	
+}

@@ -1,0 +1,27 @@
+ 
+.vb-post-icon{
+	 --dt-sp:var(--vb-icn-sp,var(--vb-sp-m))!important;
+	font-size: var(--vb-tl-fn-sz,var(--vb-p-fn-sz))!important;
+  	line-height: var(--vb-tl-li-ht,var(--vb-p-li-ht))!important;
+ }
+.vb-post-icon .vb-icn-icon{
+	width:auto !important;
+	vertical-align:var(--post-ver,top) !important;
+	align-self: var(--post-ag,initial) !important;
+	display: var(--post-display,flex) !important;
+ 
+}
+ 
+ 
+
+.vb-post-icon .vb-txt-excerpt {
+	--txt-sp: var(--vb-ex-sp,var(--vb-sp-s)) 0px 0px 0px !important;
+}
+
+.vb-post-icon .vb-btn-button {
+	--btn-sp: var(--vb-btn-sp,var(--vb-sp-m)) 0px 0px 0px !important;
+}
+
+
+ 
+  

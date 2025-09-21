@@ -1,0 +1,179 @@
+.vb-navbar-1900 {
+	--vb-dv-pd: var(--vb-1900-pd,0px);
+	--vb-dv-sz: var(--vb-1900-sz,0px);
+}
+
+.vb-navbar-1800 {
+	--vb-dv-pd: var(--vb-1800-pd,0px);
+	--vb-dv-sz: var(--vb-1800-sz,0px);
+}
+
+.vb-navbar-1700 {
+	--vb-dv-pd: var(--vb-1700-pd,0px);
+	--vb-dv-sz: var(--vb-1700-sz,0px);
+}
+
+.vb-navbar-1600 {
+	--vb-dv-pd: var(--vb-1600-pd,0px);
+	--vb-dv-sz: var(--vb-1600-sz,0px);
+}
+
+.vb-navbar-1500 {
+	--vb-dv-pd: var(--vb-1500-pd,0px);
+	--vb-dv-sz: var(--vb-1500-sz,0px);
+}
+
+.vb-navbar-1400 {
+	--vb-dv-pd: var(--vb-1400-pd,0px);
+	--vb-dv-sz: var(--vb-1400-sz,0px);
+}
+
+.vb-navbar-1300 {
+	--vb-dv-pd: var(--vb-1300-pd,0px);
+	--vb-dv-sz: var(--vb-1300-sz,0px);
+}
+
+.vb-navbar-1200 {
+	--vb-dv-pd: var(--vb-1200-pd,0px);
+	--vb-dv-sz: var(--vb-1200-sz,0px);
+}
+
+.vb-navbar-1100 {
+	--vb-dv-pd: var(--vb-1100-pd,0px);
+	--vb-dv-sz: var(--vb-1100-sz,0px);
+}
+
+@media (min-width: 1801px) and  (max-width: 1900px) {
+
+	:root {
+		--vb-1900-pd: 3px;
+	}
+}
+
+@media (min-width: 1701px) and  (max-width: 1800px) {
+
+
+	:root {
+		--vb-1900-pd: 4px;
+		--vb-1800-pd: 3px;
+		--vb-1900-sz: 1px;
+	}
+}
+
+@media (min-width: 1601px) and  (max-width: 1700px) {
+	:root {
+		--vb-1900-pd: 5px;
+		--vb-1800-pd: 4px;
+		--vb-1700-pd: 3px;
+		--vb-1900-sz: 2px;
+		--vb-1800-sz: 1px;
+	}
+}
+
+@media (min-width: 1501px) and  (max-width: 1600px) {
+
+	:root {
+		--vb-1900-pd: 6px;
+		--vb-1800-pd: 5px;
+		--vb-1700-pd: 4px;
+		--vb-1600-pd: 3px;
+		--vb-1900-sz: 3px;
+		--vb-1800-sz: 2px;
+		--vb-1700-sz: 1px;
+	}
+}
+
+@media (min-width: 1401px) and  (max-width: 1500px) {
+
+	:root {
+		--vb-1900-pd: 7px;
+		--vb-1800-pd: 6px;
+		--vb-1700-pd: 5px;
+		--vb-1600-pd: 4px;
+		--vb-1500-pd: 3px;
+		--vb-1900-sz: 4px;
+		--vb-1800-sz: 3px;
+		--vb-1700-sz: 2px;
+		--vb-1600-sz: 1px;
+	}
+}
+
+@media (min-width: 1301px) and  (max-width: 1400px) {
+
+	:root {
+		--vb-1900-pd: 8px;
+		--vb-1800-pd: 7px;
+		--vb-1700-pd: 6px;
+		--vb-1600-pd: 5px;
+		--vb-1500-pd: 4px;
+		--vb-1400-pd: 3px;
+		--vb-1900-sz: 5px;
+		--vb-1800-sz: 4px;
+		--vb-1700-sz: 3px;
+		--vb-1600-sz: 2px;
+		--vb-1500-sz: 1px;
+	}
+}
+
+@media (min-width: 1201px) and  (max-width: 1300px) {
+
+	:root {
+		--vb-1900-pd: 9px;
+		--vb-1800-pd: 8px;
+		--vb-1700-pd: 7px;
+		--vb-1600-pd: 6px;
+		--vb-1500-pd: 5px;
+		--vb-1400-pd: 4px;
+		--vb-1300-pd: 3px;
+		--vb-1900-sz: 5px;
+		--vb-1800-sz: 4px;
+		--vb-1700-sz: 3px;
+		--vb-1600-sz: 3px;
+		--vb-1500-sz: 2px;
+		--vb-1400-sz: 1px;
+	}
+}
+
+@media (min-width: 1101px) and  (max-width: 1200px) {
+
+	:root {
+		--vb-1900-pd: 10px;
+		--vb-1800-pd: 9px;
+		--vb-1700-pd: 8px;
+		--vb-1600-pd: 7px;
+		--vb-1500-pd: 6px;
+		--vb-1400-pd: 5px;
+		--vb-1300-pd: 4px;
+		--vb-1200-pd: 3px;
+		--vb-1900-sz: 7px;
+		--vb-1800-sz: 6px;
+		--vb-1700-sz: 5px;
+		--vb-1600-sz: 4px;
+		--vb-1500-sz: 3px;
+		--vb-1400-sz: 2px;
+		--vb-1300-sz: 1px;
+	}
+}
+
+@media (min-width: 1025px) and  (max-width: 1100px) {
+
+	:root {
+		--vb-1900-pd: 11px;
+		--vb-1800-pd: 10px;
+		--vb-1700-pd: 9px;
+		--vb-1600-pd: 8px;
+		--vb-1500-pd: 7px;
+		--vb-1400-pd: 6px;
+		--vb-1300-pd: 5px;
+		--vb-1200-pd: 4px;
+		--vb-1100-pd: 3px;
+		--vb-1900-sz: 8px;
+		--vb-1800-sz: 7px;
+		--vb-1700-sz: 6px;
+		--vb-1600-sz: 5px;
+		--vb-1500-sz: 4px;
+		--vb-1400-sz: 3px;
+		--vb-1300-sz: 2px;
+		--vb-1200-sz: 1px;
+	}
+}

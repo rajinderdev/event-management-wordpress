@@ -1,0 +1,209 @@
+.content-area,
+.site-main {
+	float: inline-start;
+	width: 100%;
+}
+
+ 
+.vb-content {
+	display: flex;
+	width: 100%;
+	float: inline-start;
+	position: relative;
+	position: relative;
+	flex-wrap: wrap !important;
+	flex-direction: row;
+}
+
+.vb-el-column-main {
+	flex-grow: 1;
+	width: 0px !important;
+	order: 2;
+}
+
+.vb-el-column-start {
+	--vb-col-wt: var(--vb-col-st-wt,33.331%);
+}
+
+.vb-el-column-end {
+	--vb-col-wt: var(--vb-col-en-wt,33.331%);
+}
+
+.vb-el-column-start {
+	order: 1;
+}
+
+.vb-el-column-end {
+	order: 3;
+}
+
+.vb-main >  .vb-el-column-start,
+.vb-main  > .vb-el-column-end ,
+.vb-main_end > .vb-el-column-start,
+.vb-start_main > .vb-el-column-end {
+	display: none !important;
+}
+
+.vb-main_start_end .vb-el-column-main {
+	order: 1;
+}
+
+.vb-start_end_main .vb-el-column-end,
+.vb-main_start_end .vb-el-column-start {
+	order: 2;
+}
+
+.vb-start_end_main .vb-el-column-main {
+	order: 3;
+}
+ 
+@media (max-width: 1024px) and (min-width: 768px) {
+ 	
+	.vb-el-column-start {
+		--vb-col-wt: var(--vb-col-st-wt,33.331%);
+	}
+
+	.vb-el-column-end {
+		--vb-col-wt: var(--vb-col-en-wt,33.331%);
+	}
+
+	*:is(
+  .vb-main-tab,
+  .vb-main_start-tab,
+  .vb-start_main-tab,
+  .vb-main_fullstart-tab,
+  .vb-fullstart_main-tab
+) > .vb-el-column-end,
+
+*:is(
+  .vb-main-tab,
+  .vb-main_end-tab,
+  .vb-end_main-tab,
+  .vb-main_fullend-tab,
+  .vb-fullend_main-tab
+) > .vb-el-column-start {
+		display: none !important;
+	}
+
+	*:is(
+.vb-main_end-tab,
+.vb-end_main-tab,
+.vb-main_fullend-tab,
+.vb-fullend_main-tab > .vb-el-column-end,
+
+:is(.vb-main_start-tab,
+.vb-start_main-tab,
+.vb-main_fullstart-tab,
+.vb-fullstart_main-tab) > .vb-el-column-start,
+
+:is(.vb-main_fullstart_fullend-tab,
+.vb-fullstart_main_fullend-tab,
+.vb-fullstart_fullend_main-tab,
+.vb-main_start_end-tab,
+.vb-start_end_main-tab) > *:is(.vb-el-column-start,.vb-el-column-end)) {
+		display: flex !important;
+	}
+
+	*:is(.vb-main_fullend-tab,
+.vb-main_fullstart-tab,
+.vb-fullend_main-tab,
+.vb-fullstart_main-tab,
+.vb-main_fullstart_fullend-tab,
+.vb-fullstart_main_fullend-tab,
+.vb-fullstart_fullend_main-tab,
+.vb-main_start_end-tab,
+.vb-start_end_main-tab) > .vb-el-column-main,
+
+*:is(
+.vb-main_fullend-tab,
+.vb-fullend_main-tab,
+.vb-main_fullstart_fullend-tab,
+.vb-fullstart_main_fullend-tab,
+.vb-fullstart_fullend_main-tab) > .vb-el-column-end,
+
+*:is(
+.vb-main_fullstart-tab
+,.vb-fullstart_main-tab,
+.vb-main_fullstart_fullend-tab,
+.vb-fullstart_main_fullend-tab,
+.vb-fullstart_fullend_main-tab) > .vb-el-column-start {
+		width: 100% !important;
+	}
+
+	*:is(.vb-main_start_end-tab,.vb-start_end_main-tab) > *:is(.vb-el-column-start,.vb-el-column-end) {
+		flex-grow: 1;
+	}
+
+	.vb-el-column-start,
+*:is(.vb-end_main-tab,.vb-fullend_main-tab) > .vb-el-column-end,
+*:is(.vb-main_fullstart_fullend-tab,.vb-main_start_end-tab) > .vb-el-column-main {
+		order: 1!important;
+	}
+
+	.vb-el-column-main,
+*:is(.vb-main_fullstart_fullend-tab,.vb-main_start_end-tab) > .vb-el-column-start,
+*:is(.vb-fullstart_fullend_main-tab,.vb-start_end_main-tab) > .vb-el-column-end {
+		order: 2!important;
+	}
+
+	.vb-el-column-end,
+ *:is(.vb-main_start-tab,.vb-main_fullstart-tab) > .vb-el-column-start,
+ *:is(.vb-fullstart_fullend_main-tab,.vb-start_end_main-tab) > .vb-el-column-main {
+		order: 3 !important;
+	}
+}
+
+@media (max-width: 767px) {
+	*:is(
+  .vb-main-mob,
+   .vb-main_fullstart-mob,
+  .vb-fullstart_main-mob
+) > .vb-el-column-end,
+
+*:is(
+  .vb-main-mob,
+   .vb-main_fullend-mob,
+  .vb-fullend_main-mob
+) > .vb-el-column-start {
+		display: none !important;
+	}
+
+	*:is(
+ .vb-main_fullend-mob,
+.vb-fullend_main-mob > .vb-el-column-end,
+
+:is( 
+ .vb-main_fullstart-mob,
+.vb-fullstart_main-mob) > .vb-el-column-start,
+
+:is(.vb-main_fullstart_fullend-mob,
+.vb-fullstart_main_fullend-mob,
+.vb-fullstart_fullend_main-mob) > *:is(.vb-el-column-start,.vb-el-column-end)) {
+		display: flex !important;
+	}
+
+	.vb-element-column.vb-el-column-main,
+ .vb-element-column.vb-el-column-end,
+ .vb-element-column.vb-el-column-start {
+		width: 100% !important;
+		flex-grow: 0;
+	}
+
+	.vb-el-column-start,
+.vb-fullend_main-mob > .vb-el-column-end,
+.vb-main_fullstart_fullend-mob  > .vb-el-column-main {
+		order: 1!important;
+	}
+
+	.vb-el-column-main,
+.vb-main_fullstart_fullend-mob  > .vb-el-column-start,
+.vb-fullstart_fullend_main-mob  > .vb-el-column-end {
+		order: 2!important;
+	}
+
+	.vb-el-column-end,
+ .vb-main_fullstart-mob  > .vb-el-column-start,
+.vb-fullstart_fullend_main-mob  > .vb-el-column-main {
+		order: 3 !important;
+	}
+}

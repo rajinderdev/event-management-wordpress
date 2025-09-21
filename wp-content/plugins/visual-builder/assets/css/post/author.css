@@ -1,0 +1,83 @@
+
+body{
+	--vb-author-img-wt:100px;
+	
+}
+
+@media (max-width: 1024px) {
+ 
+body{
+	--vb-author-img-wt:80px;
+}
+
+}
+@media (max-width: 768px) { 
+body{
+	--vb-author-img-wt:60px;
+}
+
+}
+
+.vb-avatar{
+ 	--avatar-sz:var(--vb-avatar-sz,75px);
+	--avatar-br-wt:var(--vb-avatar-br-wt,3px);
+	--avatar-br-cr:var(--vb-avatar-br-cr,transparent);
+	--avatar-br-st:var(--vb-avatar-br-st,solid);
+ 	--avatar-sd:var(--vb-avatar-sd,0px  0px 5px 0px rgba(138,148,158,0.15));
+ 	--avatar-rd:var(--vb-avatar-rd,10000px);
+ 
+ 	
+	width:var(--avatar-sz) !important;
+	max-width: var(--avatar-sz)!important;
+	height: avar(--avatar-sz)!important;
+	max-height: var(--avatar-sz)!important;
+	position:relative;
+	display:flex;
+}
+ 
+.vb-avatar img  {
+	width: 100%!important;
+	max-width: 100% !important;
+	height: 100%!important;
+	max-height:100%!important;
+	min-height: 0px !important;
+	position:relative !important;
+	min-width: 0px !important;
+	display: inline-block !important;
+	vertical-align: top !important;
+	min-height: 0px !important;
+ 	border-width: var(--avatar-br-wt)!important;
+	border-color: var(--avatar-br-cr)!important;
+	border-style: var(--avatar-br-st)!important;
+	box-shadow: var(--avatar-sd)!important;
+	border-radius: var(--avatar-rd)!important;
+ 
+}
+ 
+
+body .vb-post-author{
+	 --dt-sp:var(--vb-avatar-sp,var(--vb-sp-m))!important;
+ 
+  }
+
+body .vb-post-author .vb-avatar {
+	--avatar-sz: var(--vb-img-wt,var(--author-img-wt)) !important;
+ 	align-self: var(--post-ag,initial) !important;
+	display: var(--post-display,flex) !important;
+}
+
+body .vb-post-author .vb-tl-title{
+ 	--tl-fn-sz: var(--vb-tl-fn-sz,var(--vb-h5-fn-sz)) !important;
+ 	--tl-li-ht: var(--vb-tl-li-ht,var(--vb-h5-li-ht)) !important;
+ 	--tl-fn-wt: var(--vb-tl-fn-wt,var(--vb-post-tl-fn-wt,700)) !important;
+	--tl-cr: var(--vb-tl-cr,var(--vb-post-tl-cr,var(--vb-global-tl-cr)));
+	
+}
+
+body .vb-post-author .vb-txt-excerpt {
+	--txt-sp: var(--vb-ex-sp,var(--vb-sp-xs)) 0px 0px 0px !important;
+	 --txt-fn-sz: var(--vb-ex-fn-sz,var(--vb-fn-sz-xs))!important;
+	--txt-li-ht: var(--vb-ex-li-ht,var(--vb-li-ht-sm))!important;
+}
+
+ 

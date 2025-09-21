@@ -1,0 +1,34 @@
+.vb-badge-wrap{
+	position:absolute;
+ 	margin :var(--vb-badge-sp,10px);
+	display:flex;
+	gap:10px;
+ 	
+ 
+	top: 0px;
+  inset-inline-start: 0px;
+}
+
+
+.vb-badge-wrap .vb-btn-badge{
+	--btn-pd: var(--vb-badge-pd,0.5em 1em);
+	--btn-cr: var(--vb-badge-cr,var(--vb-global-primary-cr));
+	--btn-hv-cr: var(--vb-badge-hv-cr,var(--vb-global-primary-hv-cr));
+	--btn-fn-fm: var(--vb-badge-fn-fm,inherit);
+	--btn-fn-sz: var(--vb-badge-fn-sz,var(--vb-badge-sz,var(--vb-p-fn-sz)));
+	--btn-fn-wt: var(--vb-badge-fn-wt,500);
+	--btn-li-ht: var(--vb-badge-li-ht,1.1em);
+	--btn-txt-dec: var(--vb-badge-txt-dec,none);
+	--btn-txt-tf: var(--vb-badge-txt-tf,none);
+	--btn-lt-sp: var(--vb-badge-lt-sp,none);
+	--btn-wd-sp: var(--vb-badge-wd-sp,none);
+	--btn-fn-st: var(--vb-badge-fn-st,none);
+	--btn-bg: var(--vb-badge-bg,var(--vb-global-primary-bg));
+	--btn-rd: var(--vb-badge-rd,var(--vb-global-btn-rd));
+	--btn-hv-bg: var(--vb-badge-hv-bg,var(--vb-global-primary-hv-bg));
+ 
+ 
+	--btn-ti: var(--vb-badge-ti,var(--vb-global-ti-duration));
+}
+ 
+  

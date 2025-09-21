@@ -1,0 +1,241 @@
+ body{
+	--vb-global-body-wt: var(--vb-body-wt,1200px);
+	--vb-global-bg-cr: var(--vb-body-bg,#ffffff);
+ 	--vb-global-primary-bg: var(--vb-primary-bg,rgb(21, 120, 196)) ;
+ 	--vb-global-primary-bg-cr: rgb(21, 120, 196) ;
+	--vb-global-primary-cr: var(--vb-primary-cr,#ffffff) ;
+	--vb-global-primary-hv-bg: var(--vb-primary-hv-bg,#111111) ;
+ 	--vb-global-primary-hv-bg-cr: #111111 ;
+	
+	--vb-global-primary-hv-cr: var(--vb-primary-hv-cr,#ffffff) ;
+	--vb-global-font-family: var(--vb-font-family,rubik);
+	--vb-global-lk-cr: var(--vb-lk-cr,#222222) ;
+	--vb-global-lk-hv-cr: var(--vb-lk-hv-cr,#e30800);
+ 	--vb-global-tl-cr: var(--vb-lk-cr,#111111);
+	--vb-global-cr: var(--vb-cr,#666666);
+	--vb-global-hl-cr: var(--vb-hl-cr,rgb(21, 120, 196));
+	--vb-global-gry-cr: var(--vb-gry-cr,#aaaaaa);
+	--vb-global-gry-bg: var(--vb-gry-bg,#f5f5f5);
+	--vb-global-br-cr: var(--vb-br-cr,rgba(138,148,158,0.15));
+	--vb-global-br-cr-2: rgba(138,148,158,0.22);
+	--vb-global-br-cr-3: rgba(138,148,158,0.30);
+	--vb-global-rd: var(--vb-rd,0px);
+	--vb-global-btn-rd: var(--vb-btn-rd,1000px);
+	--vb-global-ti-property: background, box-shadow, color,border,-webkit-text-stroke,text-stroke,text-shadow,opacity;
+	--vb-global-ti-duration: 300ms;
+	
+  	--vb-global-gap:20px;
+	
+	--vb-global-bw-gap: 1;
+	--vb-global-bw-br-wt: 0px;
+ 	--vb-global-bw-br-st: solid;  
+
+	
+	--vb-global-box-bg: var(--vb-box-bg,#ffffff);
+	--vb-global-box-br-wt:1px;
+	--vb-global-box-br-cr: var(--vb-br-cr,rgba(138,148,158,0.15));
+	--vb-global-box-br-st:solid;
+	--vb-global-box-sd:initial;
+ 
+	
+	--vb-global-box-hv-bg: var(--vb-global-box-bg);
+	--vb-global-box-hv-br-wt:var(--vb-global-box-br-wt);
+	--vb-global-box-hv-br-cr: var(--vb-global-box-br-cr);
+	--vb-global-box-hv-br-st:var(--vb-global-box-br-st);
+	--vb-global-box-hv-sd:var(--vb-global-box-sd) ;
+	
+ 
+	
+  	
+	--vb-global-mg-bl-st: 20px;
+	--vb-global-mg-in-st: 20px;
+	--vb-global-mg-bl-en: 20px;
+	--vb-global-mg-in-en: 20px;
+	--vb-global-pd-bl-st: 0px;
+	--vb-global-pd-bl-en: 0px;
+	--vb-global-pd-in-st: 0px;
+	--vb-global-pd-in-en: 0px;
+	
+ 
+	
+	
+				
+ 	  	--vb-line: '- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -';
+ }
+ body,[class*="vb-el-"],.vb-aw > *{
+		
+	--vb-global-tl-fn-sz:22px;	
+	--vb-global-tl-fn-wt:600;	
+	--vb-global-tl-li-ht:1.45em;	
+	--vb-global-tl-fn-st:normal;
+	--vb-global-tl-txt-dec:none;
+	--vb-global-tl-txt-tf:none;
+	--vb-global-tl-lt-sp:none;
+	--vb-global-tl-wd-sp:none;
+	
+	--vb-global-fn-sz:var(--vb-p-fn-sz);	
+	--vb-global-fn-wt:400;	
+	--vb-global-li-ht:var(--vb-p-li-ht);	
+	--vb-global-fn-st:normal;
+	--vb-global-txt-dec:none;
+	--vb-global-txt-tf:none;
+	--vb-global-lt-sp:none;
+	--vb-global-wd-sp:none;	
+	
+	
+	--vb-global-btn-ht:auto;
+	--vb-global-btn-pd:.75em 1.5em;
+	--vb-global-btn-br-wt:0px;
+	--vb-global-btn-br-cr: var(--vb-br-cr,rgba(138,148,158,0.15));
+	--vb-global-btn-br-st:solid;
+	--vb-global-btn-sd: initial;
+
+ 	
+	 
+	--vb-global-btn-hv-br-wt:0px;
+	--vb-global-btn-hv-br-cr: var(--vb-br-cr,rgba(138,148,158,0.15));
+	--vb-global-btn-hv-br-st:solid;
+	--vb-global-btn-hv-sd: initial;
+	
+	
+	
+	--vb-global-btn-fn-sz:14px;	
+	--vb-global-btn-fn-wt:500;	
+	--vb-global-btn-li-ht:1.5;	
+	--vb-global-btn-fn-st:normal;
+	--vb-global-btn-txt-dec:none;
+	--vb-global-btn-txt-tf:none;
+	--vb-global-btn-lt-sp:none;
+	--vb-global-btn-wd-sp:none;		
+		 
+ 
+	--vb-global-fld-ht:auto;
+	--vb-global-fld-textarea-ht: 120px;	
+	--vb-global-fld-pd:.75em 1em;	
+	
+	--vb-global-fld-bg:var(--vb-global-box-bg);
+	--vb-global-fld-cr:var(--vb-global-lk-cr);
+	--vb-global-fld-br-wt:2px;
+	--vb-global-fld-br-cr: var(--vb-global-br-cr);
+	--vb-global-fld-br-st:solid;
+	--vb-global-fld-sd: initial;	
+	--vb-global-fld-rd: var(--vb-global-btn-rd);	
+	--vb-global-fld-textarea-rd: var(--vb-global-rd);	
+	
+
+
+
+
+
+	--vb-global-fld-fn-sz:14px;	
+	--vb-global-fld-fn-wt:400;	
+	--vb-global-fld-li-ht:1.5;	
+	--vb-global-fld-fn-st:normal;
+	--vb-global-fld-txt-dec:none;
+	--vb-global-fld-txt-tf:none;
+	--vb-global-fld-lt-sp:none;
+	--vb-global-fld-wd-sp:none;		
+
+ 		 
+} 
+body{
+	
+
+	--vb-blog-layout-ag-start:start;	
+	--vb-blog-layout-ag-top:center;	
+	
+	--vb-blog-ag-start:start;	
+	--vb-blog-ag-top:start;	 
+	
+	--vb-product-layout-ag-start:start;	
+	--vb-product-layout-ag-top:center;	
+	
+	--vb-product-ag-start:start;	
+	--vb-product-ag-top:center;		
+	
+	--vb-category-layout-ag-start:center;	
+	--vb-category-layout-ag-top:center;	
+	
+	--vb-category-ag-start:start;	
+	--vb-category-ag-top:center;		
+	
+	--vb-single-product-ag-start:start;	
+	--vb-single-product-ag-top:start;		
+	
+	--vb-single-product-layout-ag-start:start;	
+	--vb-single-product-layout-ag-top:start;		
+	
+	
+	
+	--vb-image-img-wt:25%;
+	--vb-image-img-mx-wt:50%;
+	
+	--vb-blog-img-wt-start:35%;
+	--vb-blog-img-mx-wt-start:50%;
+	
+	--vb-blog-img-wt-top:100%;
+	--vb-blog-img-mx-wt-top:100%;
+	
+	
+	--vb-product-img-wt-start:25%;
+	--vb-product-img-mx-wt-start:50%;
+	
+	--vb-product-img-wt-top:100%;
+	--vb-product-img-mx-wt-top:100%;
+	
+	--vb-single-product-img-wt-start:45%;
+	--vb-single-product-img-mx-wt-start:50%;
+	
+	--vb-single-product-img-wt-top:100%;
+	--vb-single-product-img-mx-wt-top:100%;
+	
+	
+	--vb-author-img-wt:100px;
+ 	
+	
+	
+	--vb-category-img-wt-start:25%;
+	--vb-category-img-mx-wt-start:50%;
+	
+	--vb-category-img-wt-top:100%;
+	--vb-category-img-mx-wt-top:100%;
+	
+	
+	--vb-global-table-br-wt:1px;
+	--vb-global-table-br-cr: var(--vb-br-cr,var(--vb-global-br-cr));
+	--vb-global-table-br-st:solid;
+	--vb-global-table-br-col:separate;
+	
+	--vb-global-table-row-pd:0.75em 1em;
+	--vb-global-table-row-br-wt:1px;
+	--vb-global-table-row-br-cr: var(--vb-br-cr,var(--vb-global-br-cr));
+	--vb-global-table-row-br-st:solid;
+	
+ 
+ 		
+}
+ 
+[class*="elementor-widget-vb_"]{
+	
+ --padding-top: var(--vb-global-pd-bl-st);
+  --padding-right: var(--vb-global-pd-in-en);
+  --padding-bottom: var(--vb-global-pd-bl-en);
+  --padding-left: var(--vb-global-pd-in-st);
+  	
+	--margin-top: var(--vb-global-mg-bl-st);
+  --margin-right: var(--vb-global-mg-in-en);
+  --margin-bottom: var(--vb-global-mg-bl-en);
+  --margin-left: var(--vb-global-mg-in-st);
+}
+.elementor-widget-container > [class*="vb-el-"]{
+	float: none !important;
+	--vb-global-mg-bl-st: 00px;
+	--vb-global-mg-in-st: 00px;
+	--vb-global-mg-bl-en: 00px;
+	--vb-global-mg-in-en: 00px;
+	--vb-global-pd-bl-st: 0px;
+	--vb-global-pd-bl-en: 0px;
+	--vb-global-pd-in-st: 0px;
+	--vb-global-pd-in-en: 0px;
+ 
+}

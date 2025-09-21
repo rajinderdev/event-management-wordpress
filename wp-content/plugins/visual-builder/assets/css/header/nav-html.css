@@ -1,0 +1,7 @@
+.vb-nav-html > .vb-txt-text ,
+  .vb-nav-html > .vb-txt-text {
+	--vb-global-lk-cr: var(--menu-lab-cr);
+	--vb-global-lk-hv-cr: var(--menu-lab-hv-cr,var(--menu-lab-cr));
+	--vb-global-cr: var(--menu-des-cr);
+	--vb-global-br-cr: var(--menu-item-br-cr);
+}

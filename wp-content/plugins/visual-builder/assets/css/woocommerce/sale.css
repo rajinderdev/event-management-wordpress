@@ -1,0 +1,63 @@
+ 
+
+body .vb-txt-product-sale{
+		position:absolute !important;
+ 	--txt-sp :var(--vb-sale-sp,10px);
+	display:flex;
+  	
+ 
+	top: 0px;
+  
+inset-inline-start: 0px;
+ 	--txt-pd: var(--vb-sale-pd,0.5em 1em);
+	--txt-cr: var(--vb-sale-cr,var(--vb-global-primary-cr));
+	--txt-hv-cr: var(--vb-sale-hv-cr,var(--vb-global-primary-hv-cr));
+	--txt-fn-fm: var(--vb-sale-fn-fm,inherit);
+	--txt-fn-sz: var(--vb-sale-fn-sz,var(--vb-sale-sz,var(--vb-fn-sz-xs)));
+	--txt-fn-wt: var(--vb-sale-fn-wt,400);
+	--txt-li-ht: var(--vb-sale-li-ht,1.1em);
+	--txt-txt-dec: var(--vb-sale-txt-dec,none);
+	--txt-txt-tf: var(--vb-sale-txt-tf,none);
+	--txt-lt-sp: var(--vb-sale-lt-sp,none);
+	--txt-wd-sp: var(--vb-sale-wd-sp,none);
+	--txt-fn-st: var(--vb-sale-fn-sz,none);
+	--txt-box: '';
+	--txt-bg: var(--vb-sale-bg,var(--vb-global-primary-bg));
+	--txt-rd: var(--vb-sale-rd,var(--vb-global-rd));
+	z-index:999;
+  
+ 	
+}  
+
+ 
+ 
+
+body .vb-txt-product-featured{
+		position:absolute !important;
+ 	--txt-sp :var(--vb-featured-sp,10px);
+	display:flex;
+  	
+ 
+	top: 0px;
+  inset-inline-end: 0px;
+ 	--txt-pd: var(--vb-featured-pd,0.5em 1em);
+	--txt-cr: var(--vb-featured-cr,var(--vb-global-primary-hv-cr));
+ 	--txt-fn-fm: var(--vb-featured-fn-fm,inherit);
+	--txt-fn-sz: var(--vb-featured-fn-sz,var(--vb-featured-sz,var(--vb-fn-sz-xs)));
+	--txt-fn-wt: var(--vb-featured-fn-wt,400);
+	--txt-li-ht: var(--vb-featured-li-ht,1.1em);
+	--txt-txt-dec: var(--vb-featured-txt-dec,none);
+	--txt-txt-tf: var(--vb-featured-txt-tf,none);
+	--txt-lt-sp: var(--vb-featured-lt-sp,none);
+	--txt-wd-sp: var(--vb-featured-wd-sp,none);
+	--txt-fn-st: var(--vb-featured-fn-st,none);
+	--txt-box: '';
+	--txt-bg: var(--vb-featured-bg,var(--vb-global-primary-hv-bg));
+	--txt-rd: var(--vb-featured-rd,var(--vb-global-rd));
+	z-index:999;
+  
+ 	
+}  
+ 
+  
+ 
